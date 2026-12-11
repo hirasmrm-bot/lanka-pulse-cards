@@ -33,3 +33,4 @@ Check both executions succeeded (executions_list) before retrying anything. Chec
 - Pictures: `cards/YYYY-MM-DD-data-<slug>-en.jpg` and `-ta.jpg`
 - Captions and status: `queue/datapost/YYYY-MM-DD.json`
 - Topic plan and done list: `queue/datapost/plan.md`
+- Idea bank (500 titles, Hiras 11 Dec 2026): `queue/datapost/ideas.md`. When plan.md "Next" has fewer than 15 topics, move titles from ideas.md (finance first, maps preferred) and mark used ones ✅ with the date.
