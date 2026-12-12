@@ -3,7 +3,7 @@
 Refill "Next" from ideas.md (500 titles) when it gets short. Take the first topic in "Next" whose data you can confirm from an official source. When posted, move it to "Done" with the date. If the data can't be confirmed, move it to "Skipped" with the reason. Keep at least 15 topics in "Next"; add new ones (finance first, then economy, then politics/sports/entertainment/religion/culture/education).
 
 ## Done
-- 2026-12-12 · MAP · Who goes abroad for work? Departures per 100,000 by district 2025 (CBSL/SLBFE)
+- 2026-12-12 · MAP · Who goes abroad for work? Departures per 100,000 by district 2025 (CBSL/SLBFE) · posted 5 PM ✅
 - 2026-12-13 · CHART · Remittances by country, top 10, Q1 2026 (CBSL)
 - 2026-12-14 · CHART · Rich vs poor household income 2025 (DCS HIES 2025 preliminary)
 
