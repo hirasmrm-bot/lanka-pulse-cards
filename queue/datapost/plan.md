@@ -4,7 +4,7 @@ Refill "Next" from ideas.md (500 titles) when it gets short. Take the first topi
 
 ## Done
 - 2026-12-12 · MAP · Who goes abroad for work? Departures per 100,000 by district 2025 (CBSL/SLBFE) · posted 5 PM ✅
-- 2026-12-13 · CHART · Remittances by country, top 10, Q1 2026 (CBSL)
+- 2026-12-13 · CHART · Remittances by country, top 10, Q1 2026 (CBSL) · posted 5 PM ✅
 - 2026-12-14 · CHART · Rich vs poor household income 2025 (DCS HIES 2025 preliminary)
 
 ## Next (M = map, C = chart)
