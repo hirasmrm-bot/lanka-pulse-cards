@@ -1,0 +1,13 @@
+# LankaXpress TOP 10 (8 PM daily) plan
+
+Topic order: Hiras's 1000-day list in topics-1000.txt ("நாள் 0001 ... 1000", each with EN and TA titles; 70% Sri Lanka, 30% world).
+Take the next day number after "Last day used". If a topic has no official / reliable data for a true ranking, skip it (write it under Skipped) and take the next one. Non-ranking topics (history, festivals, "Know your district", quick facts) become "10 facts about ..." with 10 points. Quiz days ("GK Quiz – Part N") become "10 questions" posts: 10 questions on the picture, answers in the first comment line of the caption ("Answers: ...").
+
+Last day used: 2
+Last post number: 001
+
+## Done
+- #001 · 2026-12-14 · Day 2 · Top 10 largest districts by area (Survey Dept via DCS)
+
+## Skipped
+- Day 1 · Top 10 banks by number of customers (no official customer numbers published)
