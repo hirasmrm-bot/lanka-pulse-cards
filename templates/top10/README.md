@@ -1,4 +1,4 @@
-# LankaXpress TOP 10 · General Knowledge · daily 8:00 PM Sri Lanka time
+# LankaXpress TOP 10 · General Knowledge · daily 8:30 PM Sri Lanka time
 
 Approved by Hiras 12 Dec 2026. English picture + caption to English page and Instagram; Tamil picture + Tamil caption to the Tamil page.
 
@@ -6,13 +6,13 @@ Approved by Hiras 12 Dec 2026. English picture + caption to English page and Ins
 - 1080x1350 (4:5) saved 2048x2560. Logo top left. NO category tag, NO post number, NO unit line on the picture (Hiras 12 Dec).
 - Every row shows its value WITH the unit, e.g. "7,179 km²", "Rs. 1.2 tn", "1,250 m", "45 %" (Hiras 12 Dec). Rows without numbers: put a short fact in "sub" and leave display "" and value null.
 - Top 3 rank badges gold/silver/bronze. Bars only when the rows have numbers.
-- "Did you know?" box with one surprising true fact. Footer "New Top 10 every day at 8 PM".
+- "Did you know?" box with one surprising true fact. Footer "New Top 10 every day at 8:30 PM".
 - Colour per topic group: geography green, money/banking gold, sport blue, history brown, world purple, nature teal, culture/religion maroon, science navy. Change colours so two days in a row never look the same.
-- Tamil picture: all Tamil (title, names, fact, footer "தினமும் இரவு 8 மணிக்கு புதிய Top 10"); numbers and technical terms in English.
+- Tamil picture: all Tamil (title, names, fact, footer "தினமும் இரவு 8:30 மணிக்கு புதிய Top 10"); numbers and technical terms in English.
 - LOOK at both pictures; nothing cut off (shorten names, lower "nfs"/"ts" if needed).
 
 ## Caption
-- First line: "🏆 LankaXpress TOP 10 #NNN: <title> 🇱🇰" (🌍 for world topics). Hook question. The 10 items as a numbered list with values. 💡 fact. Question asking for comments. "📊 Source: ...". "New Top 10 every day at 8 PM. Follow LankaXpress so you don't miss it!" Hashtags #LankaXpress #Top10 #SriLanka #GeneralKnowledge + 1 topic tag.
+- First line: "🏆 LankaXpress TOP 10 #NNN: <title> 🇱🇰" (🌍 for world topics). Hook question. The 10 items as a numbered list with values. 💡 fact. Question asking for comments. "📊 Source: ...". "New Top 10 every day at 8:30 PM. Follow LankaXpress so you don't miss it!" Hashtags #LankaXpress #Top10 #SriLanka #GeneralKnowledge + 1 topic tag.
 - Tamil caption: friendly Sri Lankan Tamil, same facts; hashtags #LankaXpress #Top10 #SriLanka #LankaXpressTamil #பொதுஅறிவு.
 - No dash characters (– or —). Accuracy first: official source or two agreeing reliable sources; never guess. Neutral on politics, religion and ethnicity.
 

@@ -1,4 +1,4 @@
-# LankaXpress TOP 10 (8 PM daily) plan
+# LankaXpress TOP 10 (8:30 PM daily) plan
 
 Topic order: Hiras's 1000-day list in topics-1000.txt ("நாள் 0001 ... 1000", each with EN and TA titles; 70% Sri Lanka, 30% world).
 Take the next day number after "Last day used". If a topic has no official / reliable data for a true ranking, skip it (write it under Skipped) and take the next one. Non-ranking topics (history, festivals, "Know your district", quick facts) become "10 facts about ..." with 10 points. Quiz days ("GK Quiz – Part N") become "10 questions" posts: 10 questions on the picture, answers in the first comment line of the caption ("Answers: ...").

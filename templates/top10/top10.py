@@ -3,7 +3,7 @@ Usage: python3 top10.py spec.json out.jpg
 spec: {"num":"001","title":"Largest districts<br>of Sri Lanka","unit":"By total area (km²)",
        "category":"GEOGRAPHY","items":[[name, sub, display, number_or_null], ... 10],
        "fact_label":"Did you know?","fact":"...","theme":{"bg":"#..","bg2":"#..","accent":"#..","bar":"#.."},
-       "lang":"en|ta", "series":"GENERAL KNOWLEDGE", "footer":"New Top 10 every day at 8 PM"}
+       "lang":"en|ta", "series":"GENERAL KNOWLEDGE", "footer":"New Top 10 every day at 8:30 PM"}
 Canvas 1080x1350 (4:5) rendered to 2048x2560 JPG. Logo only, no source on the picture.
 """
 import json, sys, os, subprocess
@@ -59,7 +59,7 @@ background:radial-gradient(circle at 85% 8%,{t["bg2"]} 0%,{t["bg"]} 60%);padding
 <div class="tt"><div class="ser">{s.get("series","GENERAL KNOWLEDGE")}</div><h1>{s["title"]}</h1>{("<div class=unit>"+s["unit"]+"</div>") if s.get("unit") else ""}</div></div>
 <div class="list">{rows}</div>
 <div class="fact"><b>{s.get("fact_label","Did you know?")}</b><span>{s["fact"]}</span></div>
-<div class="foot">{s.get("footer","New Top 10 every day at 8 PM")}</div>
+<div class="foot">{s.get("footer","New Top 10 every day at 8:30 PM")}</div>
 </body></html>'''
 tmp = out + ".html"; open(tmp, "w").write(html)
 subprocess.run(["google-chrome", "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
