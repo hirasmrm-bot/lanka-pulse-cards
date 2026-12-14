@@ -7,7 +7,7 @@ Last day used: 2
 Last post number: 001
 
 ## Done
-- #001 · 2026-12-14 · Day 2 · Top 10 largest districts by area (Survey Dept via DCS)
+- #001 · 2026-12-14 · Day 2 · Top 10 largest districts by area (Survey Dept via DCS) · posted 8:30 PM EN + IG + Tamil
 
 ## Skipped
 - Day 1 · Top 10 banks by number of customers (no official customer numbers published)
