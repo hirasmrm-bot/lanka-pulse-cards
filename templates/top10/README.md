@@ -12,8 +12,8 @@ Approved by Hiras 12 Dec 2026. English picture + caption to English page and Ins
 - LOOK at both pictures; nothing cut off (shorten names, lower "nfs"/"ts" if needed).
 
 ## Caption
-- First line: "🏆 LankaXpress TOP 10 #NNN: <title> 🇱🇰" (🌍 for world topics). Hook question. The 10 items as a numbered list with values. 💡 fact. Question asking for comments. "📊 Source: ...". "New Top 10 every day at 8:30 PM. Follow LankaXpress so you don't miss it!" Hashtags #LankaXpress #Top10 #SriLanka #GeneralKnowledge + 1 topic tag.
-- Tamil caption: friendly Sri Lankan Tamil, same facts; hashtags #LankaXpress #Top10 #SriLanka #LankaXpressTamil #பொதுஅறிவு.
+- First line: just the title with one emoji, e.g. "Largest countries in the world 🌍". Do NOT write "🏆 LankaXpress TOP 10 #NNN:" in the caption (Hiras, 15 Dec 2026). Then the hook question, e.g. "Which country is the biggest? 🤔". The 10 items as a numbered list with values. 💡 fact. No extra "Note:" lines. Question asking for comments. "📊 Source: ...". "New Top 10 every day at 8:30 PM. Follow LankaXpress so you don't miss it!" Hashtags #LankaXpress #Top10 #SriLanka #GeneralKnowledge + 1 topic tag.
+- Tamil caption: friendly Sri Lankan Tamil, same facts, same start (title first, no "TOP 10 #NNN"); hashtags #LankaXpress #Top10 #SriLanka #LankaXpressTamil #பொதுஅறிவு.
 - No dash characters (– or —). Accuracy first: official source or two agreeing reliable sources; never guess. Neutral on politics, religion and ethnicity.
 
 ## Posting: Make scenario 8317417 twice (like the 5 PM data post)
