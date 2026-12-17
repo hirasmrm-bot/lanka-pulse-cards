@@ -21,7 +21,7 @@ paths, labels = [], []
 S = 1.2  # map scale (viewBox 450x793)
 for l in geo["locations"]:
     n = l["name"]; v = vals[n]; t = (v-lo)/(hi-lo) if hi > lo else 0.5
-    fill = mix(c0, c1, t ** 0.85)
+    fill = mix(c0, c1, t ** spec.get("gamma", 0.85))
     paths.append(f'<path d="{l["path"]}" fill="{fill}" stroke="{spec["bg"]}" stroke-width="1.6"/>')
     x, y, area = cen[n]
     name = spec.get("names", {}).get(n, n)
