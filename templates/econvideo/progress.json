@@ -1,0 +1,18 @@
+{
+ "made": [
+  {
+   "day": 1,
+   "topic": "World's largest economies",
+   "date": "2026-12-18",
+   "file": "made by hand (sample)"
+  },
+  {
+   "day": 2,
+   "topic": "South Asia's largest economies",
+   "date": "2026-12-18",
+   "file": "videos/day002/spec.json"
+  }
+ ],
+ "next_day": 3,
+ "swaps": []
+}

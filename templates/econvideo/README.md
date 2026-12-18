@@ -1,0 +1,35 @@
+# LankaXpress daily economy video (bar chart race)
+
+Approved by Hiras on 18 Dec 2026. One video a day from `plan.json` (100 topics, 50 world and 50 Sri Lanka and South Asia, in posting order).
+Claude makes the video and sends it to Hiras with an English and a Tamil caption. Hiras uploads it himself (the Make free plan posts pictures only).
+Suggested upload time: 9:30 PM Sri Lanka time (7:00 PM Riyadh), Facebook Reels, Instagram Reels and YouTube Shorts.
+
+## Files
+- `render.py` draws the video from a `spec.json` (style approved: dark warm background, LankaXpress logo, yellow and rose, flags, big yellow year, timeline, pop up notes, "Did you know?" box, outro).
+- `data.py` turns IMF DataMapper or World Bank API JSON into the `items` and `data` parts of a spec.
+- `plan.json` the 100 topics in order (`data`: Ready, Check or Done) plus 20 `reserve` topics.
+- `progress.json` which days are made and the next day.
+- `videos/dayNNN/spec.json` the spec of each video made (Day 2 is the example to copy).
+- `setup.sh` run once per session (packages and fonts).
+
+## Daily steps
+1. `sh setup.sh`. Read `progress.json` (`next_day`) and that day's entry in `plan.json`.
+2. Get the data. The shell has no internet, so fetch with the Firecrawl scrape tool (`formats: ["rawHtml"]`, `_save_result_to_file: true`) and pass the saved file to `data.py`:
+   - IMF DataMapper: `https://www.imf.org/external/datamapper/api/v1/<INDICATOR>`. NGDPD (GDP, US$ billions), NGDPDPC (GDP per person, US$), PPPGDP (GDP PPP, billions), GGXWDG_NGDP (government debt, % of GDP), PCPIPCH (inflation %), NGDP_RPCH (growth %), LP (population, millions). Example: `python3 data.py imf saved.json NGDPD 1980 2026 SOUTH_ASIA > part.json`.
+   - World Bank: `https://api.worldbank.org/v2/country/all/indicator/<CODE>?format=json&per_page=20000&date=1990:2025`. BX.TRF.PWKR.CD.DT (remittances received), BM.TRF.PWKR.CD.DT (sent), FI.RES.TOTL.CD (reserves incl. gold), ST.INT.ARVL (tourist arrivals), ST.INT.RCPT.CD (tourism receipts), SP.POP.TOTL, BX.KLT.DINV.CD.WD (FDI), TX.VAL.MRCH.CD.WT (goods exports), TM.VAL.MRCH.CD.WT (imports), BX.GSR.NFSV.CD (services exports), IT.NET.USER.ZS, IT.CEL.SETS, SP.DYN.LE00.IN, EG.ELC.ACCS.ZS, SL.UEM.TOTL.ZS, DT.DOD.DECT.CD, BX.TRF.PWKR.DT.GD.ZS. Use `python3 data.py wb saved.json 1990 2025 ALL 1e-9` for US$ billions.
+   - Crops, energy, metals: FAOSTAT, Energy Institute, USGS, OICA, worldsteel. Our World in Data publishes the same FAO and Energy Institute series as CSV (`https://ourworldindata.org/grapher/<chart>.csv`); credit as "FAO via Our World in Data" or "Energy Institute via Our World in Data".
+   - Sri Lanka series: CBSL Economic and Social Statistics, SLTDA annual reports, SLBFE annual reports, UN Comtrade.
+   - Rankings of companies and people (Forbes, Interbrand, Fortune): build the yearly top 10 from the official yearly lists; check two sources.
+3. Accuracy first (Hiras's rule): never guess a number. Check 3 values against a second source. Leave out a country with many missing years and say so in the caption. Shorten the year range if early years are thin. If a "Check" topic cannot be confirmed, swap in the first unused `reserve` topic, record it in `progress.json` (`swaps`) and tell Hiras in one line.
+4. Write `videos/dayNNN/spec.json` (copy Day 2):
+   - `kicker` (yellow caps, what and unit), `title1` (white line), `title2` (yellow line, short), `years`, `fmt` (`usd_bn`, `usd_mn`, `usd`, `count` with `suffix` like " t" or " people", `pct`, or `plain` with `prefix`, `suffix`, `decimals`).
+   - `items`: id -> `name` (short, e.g. USA, UK), `flag` (ISO2) for countries, or `emoji` for products, or `initials` for companies and people. Never use photos of people or company logos.
+   - `highlight: ["LKA"]` when Sri Lanka is in the race. `top` defaults to 10.
+   - `hook`: 2 short lines (a question). `moments`: 2 or 3 `{year, kicker, lines}` for real turning points (one country passes another, a record, a crash), checked against the data. The race pauses 1.2 s on each.
+   - `did_you_know`: 3 short lines, a true fact, ideally a Sri Lanka comparison. `source` and `end_note` (for example "2026 = IMF projection").
+5. `python3 render.py videos/dayNNN/spec.json stills <frames>` and LOOK at 4 frames (start, a moment, last year, outro): nothing cut off, numbers right. Then `python3 render.py videos/dayNNN/spec.json video "/home/claude/Day NNN <Title>.mp4"` (about 43 s, 1080x1920).
+6. Captions (no dash characters anywhere; very simple English):
+   - English: title with one emoji; 2 to 3 short lines with the story and real numbers; the "Did you know" fact; "Which country surprised you the most? Tell us in the comments 👇"; "📊 Source: ... (site). <projection note>"; hashtags #LankaXpress #SriLanka + 2 or 3 topic tags.
+   - Tamil: friendly Sri Lankan Tamil, same facts and numbers, technical words in English (GDP, IMF, CSE, billion, trillion); source line in English; hashtags #LankaXpress #LankaXpressதமிழ் + topic tags.
+7. Send Hiras the video file (SendUserFile, status proactive) and one message with both captions and "Post at 9:30 PM Sri Lanka time (7:00 PM Riyadh)".
+8. Update `progress.json` (add the day, `next_day` + 1), commit `videos/dayNNN/spec.json` and `progress.json`, `git pull --rebase`, push.
