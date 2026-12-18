@@ -2,14 +2,15 @@
 
 Approved by Hiras on 18 Dec 2026. One video a day from `plan.json` (100 topics, 50 world and 50 Sri Lanka and South Asia, in posting order).
 Claude makes the video and sends it to Hiras with an English and a Tamil caption. Hiras uploads it himself (the Make free plan posts pictures only).
-Suggested upload time: 9:30 PM Sri Lanka time (7:00 PM Riyadh), Facebook Reels, Instagram Reels and YouTube Shorts.
+Upload time (decided 18 Dec 2026 from the page's own numbers): 7:00 PM Sri Lanka time (4:30 PM Riyadh), Facebook Reels, Instagram Reels and YouTube Shorts. Hiras can schedule the Reel in Meta Business Suite in the morning.
+Posting dates: Day 1 was posted on 18 Dec 2026, so Day N is posted on 17 Dec 2026 + N days (Day 2 on 19 Dec, Day 3 on 20 Dec).
 
 ## Files
 - `render.py` draws the video from a `spec.json` (style approved: dark warm background, LankaXpress logo, yellow and rose, flags, big yellow year, timeline, pop up notes, "Did you know?" box, outro).
 - `data.py` turns IMF DataMapper or World Bank API JSON into the `items` and `data` parts of a spec.
 - `plan.json` the 100 topics in order (`data`: Ready, Check or Done) plus 20 `reserve` topics.
 - `progress.json` which days are made and the next day.
-- `videos/dayNNN/spec.json` the spec of each video made (Day 2 is the example to copy).
+- `videos/dayNNN/spec.json` and `videos/dayNNN/captions.md` for each video made (Day 2 is the example to copy).
 - `setup.sh` run once per session (packages and fonts).
 
 ## Daily steps
@@ -31,5 +32,6 @@ Suggested upload time: 9:30 PM Sri Lanka time (7:00 PM Riyadh), Facebook Reels, 
 6. Captions (no dash characters anywhere; very simple English):
    - English: title with one emoji; 2 to 3 short lines with the story and real numbers; the "Did you know" fact; "Which country surprised you the most? Tell us in the comments 👇"; "📊 Source: ... (site). <projection note>"; hashtags #LankaXpress #SriLanka + 2 or 3 topic tags.
    - Tamil: friendly Sri Lankan Tamil, same facts and numbers, technical words in English (GDP, IMF, CSE, billion, trillion); source line in English; hashtags #LankaXpress #LankaXpressதமிழ் + topic tags.
-7. Send Hiras the video file (SendUserFile, status proactive) and one message with both captions and "Post at 9:30 PM Sri Lanka time (7:00 PM Riyadh)".
-8. Update `progress.json` (add the day, `next_day` + 1), commit `videos/dayNNN/spec.json` and `progress.json`, `git pull --rebase`, push.
+7. Save both captions in `videos/dayNNN/captions.md`. Send Hiras the video file (SendUserFile, status proactive) and one message with both captions and "Post today at 7:00 PM Sri Lanka time (4:30 PM Riyadh)".
+8. Update `progress.json` (add the day, `next_day` + 1), commit `videos/dayNNN/` and `progress.json`, `git pull --rebase`, push.
+9. On Sundays only: if the Composio Facebook tools are connected, compare the views of the last 7 videos on both pages (English 1397967303405291, Tamil 1477827788748623) and tell Hiras in 2 or 3 lines how they did and whether the upload time should change.
