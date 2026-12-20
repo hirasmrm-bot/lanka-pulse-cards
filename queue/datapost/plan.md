@@ -13,7 +13,6 @@ Refill "Next" from ideas.md (500 titles) when it gets short. Take the first topi
 - 2026-12-19 · MAP · Where is Sri Lanka's money made? Provincial share of GDP 2024, each district shown with its province share (CBSL PGDP 2024, released 22 Dec 2025; latest available) · posted 5 PM ✅
 
 ## Next (M = map, C = chart)
-1. M · GDP per person by province (CBSL)
 2. M · Average monthly household income by district (DCS HIES, latest with districts)
 3. M · Paddy production by district (DCS paddy statistics, latest season)
 4. M · Population density by district (DCS Census 2024)
@@ -30,3 +29,4 @@ Refill "Next" from ideas.md (500 titles) when it gets short. Take the first topi
 15. M · Women's share of foreign job departures by district (SLBFE / CBSL)
 
 ## Skipped
+- 2026-12-20 · M · GDP per person by province (CBSL): the CBSL PGDP 2024 release (22 Dec 2025) gives only provincial GDP values and shares, no per person figures; computing them would need a population figure not in the release, so not posted
