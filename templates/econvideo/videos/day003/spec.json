@@ -603,5 +603,10 @@
   "dyk_y": 1186,
   "dyk_w": 345,
   "year_size": 128
- }
+ },
+ "intro_seconds": 2.0,
+ "race_seconds": 50.7,
+ "hold_seconds": 1.5,
+ "end_seconds": 4.3,
+ "outro_seconds": 3.0
 }

@@ -44,11 +44,13 @@ ROSE = (232, 90, 138)
 CREAM = (255, 244, 214)
 
 # ---- timing: race about 36 s whatever the number of years; the race pauses on each moment
-N_INTRO = 48
-HOLD = 36                     # 1.2 s pause on a moment year
+# optional spec keys to slow it down: intro_seconds, race_seconds, hold_seconds, end_seconds, outro_seconds
+TIMED = 'race_seconds' in S
+N_INTRO = round(S.get('intro_seconds', 1.6) * FPS)
+HOLD = round(S.get('hold_seconds', 1.2) * FPS)   # pause on a moment year
 MOMENT_YEARS = sorted({int(m['year']) for m in S.get('moments', [])})
 nseg = len(YEARS) - 1
-SEG = max(12, min(42, round((36 - 1.2 * len(MOMENT_YEARS)) * FPS / max(1, nseg))))
+SEG = max(12, min(120 if TIMED else 42, round((S.get('race_seconds', 36) - HOLD / FPS * len(MOMENT_YEARS)) * FPS / max(1, nseg))))
 TL = []                       # per race frame: (year_a, u) with u in [0,1]
 for i in range(nseg):
     a = Y0 + i
@@ -61,8 +63,8 @@ for idx, (a, u) in enumerate(TL):
     if u == 1.0 and a + 1 in MOMENT_YEARS and a + 1 not in MOMENT_FRAME:
         MOMENT_FRAME[a + 1] = N_INTRO + idx
 N_RACE = len(TL)
-N_END = 90
-N_OUT = 90
+N_END = round(S.get('end_seconds', 3) * FPS)
+N_OUT = round(S.get('outro_seconds', 3) * FPS)
 XF = 15
 TOTAL = N_INTRO + N_RACE + N_END + N_OUT
 END0 = N_INTRO + N_RACE
