@@ -11,22 +11,25 @@ Refill "Next" from ideas.md (500 titles) when it gets short. Take the first topi
 - 2026-12-17 · MAP · Where do Sri Lankans live? Population by district, Census 2024 (DCS Census 2024 Final Report, Table 3.2) · posted 5 PM ✅
 - 2026-12-18 · MAP · Which districts are growing fastest? Population growth 2012 to 2024 by district, % change (DCS Census 2024 Final Report, Table 3.3) · posted 5 PM ✅
 - 2026-12-19 · MAP · Where is Sri Lanka's money made? Provincial share of GDP 2024, each district shown with its province share (CBSL PGDP 2024, released 22 Dec 2025; latest available) · posted 5 PM ✅
+- 2026-12-20 · MAP · How much does a family earn? Average monthly household income by district 2019 (DCS HIES 2019 Final Results, Table 01; latest district data) · posted 5 PM ✅
 
 ## Next (M = map, C = chart)
-2. M · Average monthly household income by district (DCS HIES, latest with districts)
-3. M · Paddy production by district (DCS paddy statistics, latest season)
-4. M · Population density by district (DCS Census 2024)
-5. M · Computer literacy by district (DCS Computer Literacy Statistics)
-6. M · Households with own house by district (DCS Census 2024)
-7. M · Labour force participation by district (DCS LFS)
-8. C · Sri Lanka's top export markets (EDB / CBSL, latest year)
-9. C · Who Sri Lanka owes money to: external debt by lender (Ministry of Finance / CBSL)
-10. C · Sri Lanka's top 10 companies on the CSE by market value (CSE)
-11. M · Average household size by district (DCS Census 2024)
-12. M · Fish production by district (Ministry of Fisheries / DCS)
-13. C · Inflation: Sri Lanka vs South Asian neighbours (IMF / national data)
-14. C · Income per person: Sri Lanka vs South Asia (IMF WEO latest)
-15. M · Women's share of foreign job departures by district (SLBFE / CBSL)
+1. M · Average monthly household income by district (DCS HIES, latest with districts)
+2. M · Paddy production by district (DCS paddy statistics, latest season)
+3. M · Population density by district (DCS Census 2024)
+4. M · Computer literacy by district (DCS Computer Literacy Statistics)
+5. M · Households with own house by district (DCS Census 2024)
+6. M · Labour force participation by district (DCS LFS)
+7. C · Sri Lanka's top export markets (EDB / CBSL, latest year)
+8. C · Who Sri Lanka owes money to: external debt by lender (Ministry of Finance / CBSL)
+9. C · Sri Lanka's top 10 companies on the CSE by market value (CSE)
+10. M · Average household size by district (DCS Census 2024)
+11. M · Fish production by district (Ministry of Fisheries / DCS)
+12. C · Inflation: Sri Lanka vs South Asian neighbours (IMF / national data)
+13. C · Income per person: Sri Lanka vs South Asia (IMF WEO latest)
+14. M · Women's share of foreign job departures by district (SLBFE / CBSL)
+15. M · Average monthly household spending by district (DCS HIES 2019)
+16. M · Median household income by district (DCS HIES 2019)
 
 ## Skipped
 - 2026-12-20 · M · GDP per person by province (CBSL): the CBSL PGDP 2024 release (22 Dec 2025) gives only provincial GDP values and shares, no per person figures; computing them would need a population figure not in the release, so not posted

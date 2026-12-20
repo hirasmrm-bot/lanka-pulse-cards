@@ -49,9 +49,9 @@ Tags: [M] district or province map · [C] chart / ranking / comparison.
 ## B. Income, poverty and household spending (41 to 75)
 41. [C] Rich vs poor: what a family earns ✅ 2026-12-14
 42. [M] Poverty rate by district
-43. [M] Average monthly household income by district
-44. [M] Median household income by district
-45. [M] Average monthly household spending by district
+43. [M] Average monthly household income by district ✅ 2026-12-20
+44. [M] Median household income by district (moved to plan 2026-12-20)
+45. [M] Average monthly household spending by district (moved to plan 2026-12-20)
 46. [M] Share of spending on food by district
 47. [C] Where a Sri Lankan family's money goes: food, housing, transport, education, health
 48. [C] Household income: 2016 vs 2019 vs 2025 (real and nominal)
