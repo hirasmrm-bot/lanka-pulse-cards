@@ -8,6 +8,8 @@ spec.json keys (see README.md):
   kicker, title1, title2, years: [first, last], fmt, items, data, top (default 10),
   hook: [line, line], moments: [{year, kicker, lines}], did_you_know: [lines],
   source, end_note, highlight: [ids], grid_unit (optional number), outro_line
+  layout (optional): callout_x1, callout_y, callout_w, dyk_x1, dyk_y, dyk_w, year_size
+    (move the boxes and shrink the year when short bars put value labels under them)
 """
 import json, sys, math, os, subprocess
 import cairocffi as cairo
@@ -308,6 +310,9 @@ for m in S.get('moments', []):
         continue
     MOMENTS.append((f0 - 6, f0 + HOLD + 8, m.get('kicker', str(m['year'])), m['lines']))
 
+# optional per video layout (when the leader is far ahead, short bars put labels under the boxes and the year)
+LAY = S.get('layout', {})
+
 T1, T2 = S['title1'], S['title2']
 T_SIZE = min(fit_size(T1, F900, 82, 960), 82)
 PILL = S.get('pill', f'{Y0} to {Y1}')
@@ -377,11 +382,11 @@ def chart_frame(f):
     for (f0, f1, kick, lines) in MOMENTS:
         if f0 <= f <= f1:
             a = min(1.0, (f - f0) / 8, (f1 - f) / 8)
-            infos.append(callout(c, 930, 1150, 470, lines, a, kick))
+            infos.append(callout(c, LAY.get('callout_x1', 930), LAY.get('callout_y', 1150), LAY.get('callout_w', 470), lines, a, kick))
     if f >= END0 and S.get('did_you_know'):
         a = min(1.0, (f - END0 - 10) / 10)
         if a > 0:
-            infos.append(callout(c, 940, 1030, 520, S['did_you_know'], a, 'DID YOU KNOW?'))
+            infos.append(callout(c, LAY.get('dyk_x1', 940), LAY.get('dyk_y', 1030), LAY.get('dyk_w', 520), S['did_you_know'], a, 'DID YOU KNOW?'))
 
     im = Image.frombuffer('RGBA', (W, H), bytes(s.get_data()), 'raw', 'BGRA', 0, 1).convert('RGB')
     d = ImageDraw.Draw(im, 'RGBA')
@@ -409,7 +414,7 @@ def chart_frame(f):
         vcol = YEL if rank == 1 else CREAM
         text(d, (X_BAR + bl + 14, y0 + BAR_DY + BAR_H / 2), fmt(vals[k] * grow), F900, 31, vcol, anchor='lm', alpha=a)
 
-    text(d, (930, 1468), str(min(max(yr, Y0), Y1)), F900, 176, YEL, anchor='rs', alpha=0.95)
+    text(d, (930, 1468), str(min(max(yr, Y0), Y1)), F900, LAY.get('year_size', 176), YEL, anchor='rs', alpha=0.95)
     text(d, (80, 1598), str(Y0), F800, 24, (150, 140, 120))
     text(d, (900, 1598), str(Y1), F800, 24, (150, 140, 120), anchor='ra')
     src = S['source']
