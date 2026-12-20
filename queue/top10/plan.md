@@ -3,8 +3,8 @@
 Topic order: Hiras's 1000-day list in topics-1000.txt ("நாள் 0001 ... 1000", each with EN and TA titles; 70% Sri Lanka, 30% world).
 Take the next day number after "Last day used". If a topic has no official / reliable data for a true ranking, skip it (write it under Skipped) and take the next one. Non-ranking topics (history, festivals, "Know your district", quick facts) become "10 facts about ..." with 10 points. Quiz days ("GK Quiz – Part N") become "10 questions" posts: 10 questions on the picture, answers in the first comment line of the caption ("Answers: ...").
 
-Last day used: 7
-Last post number: 006
+Last day used: 8
+Last post number: 007
 
 ## Done
 - #001 · 2026-12-14 · Day 2 · Top 10 largest districts by area (Survey Dept via DCS) · posted 8:30 PM EN + IG + Tamil
@@ -13,6 +13,7 @@ Last post number: 006
 - #004 · 2026-12-17 · Day 5 · Presidents of Sri Lanka, all 10 in order of time (Parliament of Sri Lanka, Heads of State, checked with Wikipedia) · posted 8:30 PM EN + IG + Tamil
 - #005 · 2026-12-18 · Day 6 · Top 10 largest economies by nominal GDP 2026 (IMF World Economic Outlook, October 2026, checked with IMF DataMapper and two sites) · posted 8:30 PM EN + IG + Tamil
 - #006 · 2026-12-19 · Day 7 · Sri Lanka's 1996 World Cup win, 10 facts (ESPNcricinfo scorecards, checked with Wikipedia) · posted 8:30 PM EN + IG + Tamil
+- #007 · 2026-12-20 · Day 8 · Thai Pongal, 10 facts (CBSL Bank Holidays 2027, Britannica, Wikipedia) · posted 8:30 PM EN + IG + Tamil
 
 ## Skipped
 - Day 1 · Top 10 banks by number of customers (no official customer numbers published)
