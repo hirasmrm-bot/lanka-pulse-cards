@@ -7,6 +7,8 @@ Posting dates: Day 1 was posted on 18 Dec 2026, so Day N is posted on 17 Dec 202
 
 ## Files
 - `render.py` draws the video from a `spec.json` (style approved: dark warm background, LankaXpress logo, yellow and rose, flags, big yellow year, timeline, pop up notes, "Did you know?" box, outro).
+  Length: 1 minute (Hiras, 20 Dec 2026, from Day 3: the first 42 s version was too fast). 2 s intro, race about 50.7 s with a 1.5 s pause on each moment, 4.3 s "Did you know?" hold, 3 s outro. These are the render.py defaults, so a normal spec needs no timing keys.
+  Optional spec `layout` (box positions, year size) for races where the leader is far ahead and short bars put value labels under the boxes (see Day 3).
 - `data.py` turns IMF DataMapper or World Bank API JSON into the `items` and `data` parts of a spec.
 - `plan.json` the 100 topics in order (`data`: Ready, Check or Done) plus 20 `reserve` topics.
 - `progress.json` which days are made and the next day.
@@ -28,7 +30,7 @@ Posting dates: Day 1 was posted on 18 Dec 2026, so Day N is posted on 17 Dec 202
    - `highlight: ["LKA"]` when Sri Lanka is in the race. `top` defaults to 10.
    - `hook`: 2 short lines (a question). `moments`: 2 or 3 `{year, kicker, lines}` for real turning points (one country passes another, a record, a crash), checked against the data. The race pauses 1.2 s on each.
    - `did_you_know`: 3 short lines, a true fact, ideally a Sri Lanka comparison. `source` and `end_note` (for example "2026 = IMF projection").
-5. `python3 render.py videos/dayNNN/spec.json stills <frames>` and LOOK at 4 frames (start, a moment, last year, outro): nothing cut off, numbers right. Then `python3 render.py videos/dayNNN/spec.json video "/home/claude/Day NNN <Title>.mp4"` (about 43 s, 1080x1920).
+5. `python3 render.py videos/dayNNN/spec.json stills <frames>` and LOOK at 4 frames (start, a moment, last year, outro): nothing cut off, numbers right. Then `python3 render.py videos/dayNNN/spec.json video "/home/claude/Day NNN <Title>.mp4"` (1 minute, 1080x1920).
 6. Captions (no dash characters anywhere; very simple English):
    - English: title with one emoji; 2 to 3 short lines with the story and real numbers; the "Did you know" fact; "Which country surprised you the most? Tell us in the comments 👇"; "📊 Source: ... (site). <projection note>"; hashtags #LankaXpress #SriLanka + 2 or 3 topic tags.
    - Tamil: friendly Sri Lankan Tamil, same facts and numbers, technical words in English (GDP, IMF, CSE, billion, trillion); source line in English; hashtags #LankaXpress #LankaXpressதமிழ் + topic tags.
