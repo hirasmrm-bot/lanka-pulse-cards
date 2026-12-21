@@ -14,7 +14,7 @@ Refill "Next" from ideas.md (500 titles) when it gets short. Take the first topi
 - 2026-12-20 · MAP · How much does a family earn? Average monthly household income by district 2019 (DCS HIES 2019 Final Results, Table 01; latest district data) · posted 5 PM ✅
 - 2026-12-21 · MAP · Where does Sri Lanka's rice come from? Paddy harvest by district, 2025/26 Maha season (DCS Paddy Statistics 2025/2026 Maha, metric units; latest season) · posted 5 PM ✅
 
-## Next(M = map, C = chart)
+## Next (M = map, C = chart)
 1. M · Population density by district (DCS Census 2024)
 2. M · Computer literacy by district (DCS Computer Literacy Statistics)
 3. M · Households with own house by district (DCS Census 2024)
