@@ -10,7 +10,7 @@ Tags: [M] district or province map · [C] chart / ranking / comparison.
 3. [M] Which district sends the most women abroad for work?
 4. [M] Which district sends the most men abroad for work?
 5. [M] Female share of foreign job departures by district
-6. [M] Total foreign job departures by district (number of people)
+6. [M] Total foreign job departures by district (number of people) (moved to plan 2026-12-21)
 7. [M] Skilled workers going abroad by district
 8. [M] Housemaid / domestic worker departures by district
 9. [C] Top 10 countries Sri Lankans go to for work
