@@ -17,8 +17,14 @@
    "topic": "Richest countries per person",
    "date": "2026-12-20",
    "file": "videos/day003/spec.json"
+  },
+  {
+   "day": 4,
+   "topic": "Where Sri Lankans go to work abroad",
+   "date": "2026-12-21",
+   "file": "videos/day004/spec.json"
   }
  ],
- "next_day": 4,
+ "next_day": 5,
  "swaps": []
 }

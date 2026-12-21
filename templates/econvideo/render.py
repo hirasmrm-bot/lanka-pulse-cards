@@ -250,6 +250,8 @@ def grid_label(t):
         return f'{t:g}%'
     if k == 'count':
         return big(t, [(1e9, 1e9, 'B', 0), (1e6, 1e6, 'M', 0), (1e3, 1e3, 'K', 0), (0, 1, '', 0)]).replace('.0', '')
+    if k == 'plain':       # plain numbers get thousands commas, e.g. 20,000
+        return f"{FMT.get('prefix', '')}{t:,g}"
     return f'{t:g}'
 
 

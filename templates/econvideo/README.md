@@ -29,6 +29,7 @@ Posting dates: Day 1 was posted on 18 Dec 2026, so Day N is posted on 17 Dec 202
    - `items`: id -> `name` (short, e.g. USA, UK), `flag` (ISO2) for countries, or `emoji` for products, or `initials` for companies and people. Never use photos of people or company logos.
    - `highlight: ["LKA"]` when Sri Lanka is in the race. `top` defaults to 10.
    - `hook`: 2 short lines (a question). `moments`: 2 or 3 `{year, kicker, lines}` for real turning points (one country passes another, a record, a crash), checked against the data. The race pauses 1.2 s on each.
+   - A year moves in 4 s at most, so a race with about 10 years runs short of 1 minute: raise `hold_seconds` and `end_seconds` in the spec (Day 4 uses 2.5 and 6.5). `plain` numbers get commas on the grid (20,000).
    - `did_you_know`: 3 short lines, a true fact, ideally a Sri Lanka comparison. `source` and `end_note` (for example "2026 = IMF projection").
 5. `python3 render.py videos/dayNNN/spec.json stills <frames>` and LOOK at 4 frames (start, a moment, last year, outro): nothing cut off, numbers right. Then `python3 render.py videos/dayNNN/spec.json video "/home/claude/Day NNN <Title>.mp4"` (1 minute, 1080x1920).
 6. Captions (no dash characters anywhere; very simple English):
