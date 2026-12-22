@@ -24,7 +24,7 @@ Tags: [M] district or province map · [C] chart / ranking / comparison.
 17. [C] Skilled vs low skilled departures over the years
 18. [C] Departures to South Korea, Japan and Israel: the new destinations
 19. [C] Departures to Europe: Romania, Italy, Cyprus and others
-20. [M] Departures per 100,000 by district: 2020 vs 2025, who grew most?
+20. [M] Departures per 100,000 by district: 2020 vs 2025, who grew most? (moved to plan 2026-12-22)
 21. [C] Middle East share of departures over 10 years
 22. [C] Passport issues by month
 23. [C] Total departures by Sri Lankans vs departures for jobs
