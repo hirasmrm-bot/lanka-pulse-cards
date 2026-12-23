@@ -60,7 +60,7 @@ Tags: [M] district or province map · [C] chart / ranking / comparison.
 51. [M] Number of poor people by district
 52. [C] Income share of the richest 10% vs poorest 10%
 53. [C] Gini coefficient over the years
-54. [M] Aswesuma welfare beneficiaries by district
+54. [M] Aswesuma welfare beneficiaries by district (moved to plan 2026-12-23)
 55. [C] Aswesuma payments: how much each group gets
 56. [M] Samurdhi / welfare families per 1,000 households by district
 57. [C] Income sources of Sri Lankan households (wages, business, agriculture, remittances, other)
