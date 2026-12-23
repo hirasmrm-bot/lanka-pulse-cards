@@ -42,11 +42,11 @@
   },
   {
    "day": 6,
-   "topic": "World's biggest tea producers",
+   "topic": "Rupees for 1 dollar, riyal, dirham, pound, euro",
    "group": "Sri Lanka and South Asia",
-   "data": "Ready",
-   "source": "FAOSTAT",
-   "votes": 6
+   "data": "Done",
+   "source": "CBSL",
+   "votes": 1
   },
   {
    "day": 7,
@@ -58,11 +58,12 @@
   },
   {
    "day": 8,
-   "topic": "Rupees for 1 dollar, riyal, dirham, pound, euro",
+   "topic": "World's biggest tea producers",
    "group": "Sri Lanka and South Asia",
-   "data": "Ready",
-   "source": "CBSL",
-   "votes": 1
+   "data": "Check",
+   "source": "FAOSTAT",
+   "votes": 6,
+   "note": "FAOSTAT API now needs a login and OWID tea series stops in 1990; needs another official source or bulks-faostat.fao.org allowed"
   },
   {
    "day": 9,
