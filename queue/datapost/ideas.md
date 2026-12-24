@@ -11,12 +11,12 @@ Tags: [M] district or province map · [C] chart / ranking / comparison.
 4. [M] Which district sends the most men abroad for work?
 5. [M] Female share of foreign job departures by district
 6. [M] Total foreign job departures by district (number of people) (moved to plan 2026-12-21)
-7. [M] Skilled workers going abroad by district
+7. [M] Skilled workers going abroad by district (moved to plan 2026-12-24)
 8. [M] Housemaid / domestic worker departures by district
-9. [C] Top 10 countries Sri Lankans go to for work
+9. [C] Top 10 countries Sri Lankans go to for work (moved to plan 2026-12-24)
 10. [C] Saudi Arabia vs UAE vs Qatar vs Kuwait: workers sent and money received
 11. [C] Remittances by month: which month brings the most money?
-12. [C] Remittances year by year since 2010
+12. [C] Remittances year by year since 2010 (moved to plan 2026-12-24)
 13. [C] Remittances vs tea exports vs apparel exports vs tourism earnings
 14. [C] Remittances vs foreign direct investment
 15. [C] Money sent home per worker by destination country
