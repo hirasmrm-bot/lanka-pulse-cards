@@ -8,7 +8,7 @@ spec.json keys (see README.md):
   kicker, title1, title2, years: [first, last], fmt, items, data, top (default 10),
   hook: [line, line], moments: [{year, kicker, lines}], did_you_know: [lines],
   source, end_note, highlight: [ids], grid_unit (optional number), outro_line
-  layout (optional): callout_x1, callout_y, callout_w, dyk_x1, dyk_y, dyk_w, year_size
+  layout (optional): callout_x1, callout_y, callout_w, dyk_x1, dyk_y, dyk_w, year_size, bar_scale (e.g. 0.62 for shorter bars)
     (move the boxes and shrink the year when short bars put value labels under them)
 """
 import json, sys, math, os, subprocess
@@ -317,6 +317,7 @@ for m in S.get('moments', []):
 
 # optional per video layout (when the leader is far ahead, short bars put labels under the boxes and the year)
 LAY = S.get('layout', {})
+BAR_L = int(BAR_L * LAY.get('bar_scale', 1.0))   # shorter bars leave room for the note boxes
 
 T1, T2 = S['title1'], S['title2']
 T_SIZE = min(fit_size(T1, F900, 82, 960), 82)

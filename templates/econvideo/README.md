@@ -4,6 +4,7 @@ Approved by Hiras on 18 Dec 2026. One video a day from `plan.json` (100 topics, 
 Claude makes the video and sends it to Hiras with an English and a Tamil caption. Hiras uploads it himself (the Make free plan posts pictures only).
 Upload time (decided 18 Dec 2026 from the page's own numbers): 7:00 PM Sri Lanka time (4:30 PM Riyadh), Facebook Reels, Instagram Reels and YouTube Shorts. Hiras can schedule the Reel in Meta Business Suite in the morning.
 Posting dates: Day 1 was posted on 18 Dec 2026, so Day N is posted on 17 Dec 2026 + N days (Day 2 on 19 Dec, Day 3 on 20 Dec).
+When value labels run under the note boxes (bars of similar length), set `layout.bar_scale` (e.g. 0.62) and a smaller `year_size` (e.g. 140), as Day 7 does.
 Early runs: a scheduled run can fire early or twice. Each `progress.json` entry has `post_date` (17 Dec 2026 + N days). If the video for today's post date (or a later one) is already made, do not make another; just tell Hiras it is ready and schedule the next run. Day 4 was re-cut to 50 s on 21 Dec at Hiras's request (same content); other days stay 1 minute unless he asks.
 
 ## Files

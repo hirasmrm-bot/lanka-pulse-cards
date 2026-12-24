@@ -39,9 +39,16 @@
    "date": "2026-12-23",
    "post_date": "2026-12-23",
    "file": "videos/day006/spec.json"
+  },
+  {
+   "day": 7,
+   "topic": "World's richest people",
+   "date": "2026-12-24",
+   "post_date": "2026-12-24",
+   "file": "videos/day007/spec.json"
   }
  ],
- "next_day": 7,
+ "next_day": 8,
  "swaps": [
   {
    "date": "2026-12-23",

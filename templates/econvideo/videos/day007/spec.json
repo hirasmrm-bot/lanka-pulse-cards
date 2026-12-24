@@ -1,0 +1,323 @@
+{
+ "kicker": "FORBES LIST  |  NET WORTH, US$",
+ "title1": "World's richest",
+ "title2": "people",
+ "years": [
+  2016,
+  2026
+ ],
+ "fmt": {
+  "kind": "usd_bn"
+ },
+ "items": {
+  "ELON_MUSK": {
+   "name": "Elon Musk",
+   "initials": "EM",
+   "color": "#E5484D"
+  },
+  "LARRY_PAGE": {
+   "name": "Larry Page",
+   "initials": "LP",
+   "color": "#2DD4BF"
+  },
+  "SERGEY_BRIN": {
+   "name": "Sergey Brin",
+   "initials": "SB",
+   "color": "#86EFAC"
+  },
+  "JEFF_BEZOS": {
+   "name": "Jeff Bezos",
+   "initials": "JB",
+   "color": "#FB923C"
+  },
+  "MARK_ZUCKERBERG": {
+   "name": "Mark Zuckerberg",
+   "initials": "MZ",
+   "color": "#93C5FD"
+  },
+  "LARRY_ELLISON": {
+   "name": "Larry Ellison",
+   "initials": "LE",
+   "color": "#F472B6"
+  },
+  "BERNARD_ARNAULT": {
+   "name": "Bernard Arnault",
+   "initials": "BA",
+   "color": "#A78BFA"
+  },
+  "JENSEN_HUANG": {
+   "name": "Jensen Huang",
+   "initials": "JH",
+   "color": "#E5484D"
+  },
+  "WARREN_BUFFETT": {
+   "name": "Warren Buffett",
+   "initials": "WB",
+   "color": "#4ADE80"
+  },
+  "AMANCIO_ORTEGA": {
+   "name": "Amancio Ortega",
+   "initials": "AO",
+   "color": "#FCD34D"
+  },
+  "STEVE_BALLMER": {
+   "name": "Steve Ballmer",
+   "initials": "SB",
+   "color": "#93C5FD"
+  },
+  "BILL_GATES": {
+   "name": "Bill Gates",
+   "initials": "BG",
+   "color": "#60A5FA"
+  },
+  "MUKESH_AMBANI": {
+   "name": "Mukesh Ambani",
+   "initials": "MA",
+   "color": "#F5C518"
+  },
+  "MICHAEL_BLOOMBERG": {
+   "name": "Michael Bloomberg",
+   "initials": "MB",
+   "color": "#FDBA74"
+  },
+  "CARLOS_SLIM": {
+   "name": "Carlos Slim",
+   "initials": "CS",
+   "color": "#FDBA74"
+  },
+  "JIM_WALTON": {
+   "name": "Jim Walton",
+   "initials": "JW",
+   "color": "#BEF264"
+  },
+  "ALICE_WALTON": {
+   "name": "Alice Walton",
+   "initials": "AW",
+   "color": "#F0ABFC"
+  },
+  "ROB_WALTON": {
+   "name": "Rob Walton",
+   "initials": "RW",
+   "color": "#CBD5E1"
+  },
+  "CHARLES_KOCH": {
+   "name": "Charles Koch",
+   "initials": "CK",
+   "color": "#D6B98C"
+  },
+  "DAVID_KOCH": {
+   "name": "David Koch",
+   "initials": "DK",
+   "color": "#A3E635"
+  }
+ },
+ "data": {
+  "ELON_MUSK": {
+   "2026": 839.0,
+   "2025": 342.0,
+   "2024": 195.0,
+   "2023": 180.0,
+   "2022": 219.0,
+   "2021": 151.0
+  },
+  "LARRY_PAGE": {
+   "2026": 257.0,
+   "2025": 144.0,
+   "2024": 114.0,
+   "2022": 111.0,
+   "2021": 91.5,
+   "2019": 50.8
+  },
+  "SERGEY_BRIN": {
+   "2026": 237.0,
+   "2025": 138.0,
+   "2022": 107.0,
+   "2021": 89.0
+  },
+  "JEFF_BEZOS": {
+   "2026": 224.0,
+   "2025": 215.0,
+   "2024": 194.0,
+   "2023": 114.0,
+   "2022": 177.0,
+   "2021": 177.0,
+   "2020": 113.0,
+   "2019": 131.0,
+   "2018": 112.0,
+   "2017": 72.8,
+   "2016": 45.2
+  },
+  "MARK_ZUCKERBERG": {
+   "2026": 222.0,
+   "2025": 216.0,
+   "2024": 177.0,
+   "2021": 97.0,
+   "2020": 54.7,
+   "2019": 62.3,
+   "2018": 71.0,
+   "2017": 56.0,
+   "2016": 44.6
+  },
+  "LARRY_ELLISON": {
+   "2026": 190.0,
+   "2025": 192.0,
+   "2024": 141.0,
+   "2023": 107.0,
+   "2022": 106.0,
+   "2021": 93.0,
+   "2020": 59.0,
+   "2019": 62.5,
+   "2018": 58.5,
+   "2017": 52.2,
+   "2016": 43.6
+  },
+  "BERNARD_ARNAULT": {
+   "2026": 171.0,
+   "2025": 178.0,
+   "2024": 233.0,
+   "2023": 211.0,
+   "2022": 158.0,
+   "2021": 150.0,
+   "2020": 76.0,
+   "2019": 76.0,
+   "2018": 72.0
+  },
+  "JENSEN_HUANG": {
+   "2026": 154.0
+  },
+  "WARREN_BUFFETT": {
+   "2026": 149.0,
+   "2025": 154.0,
+   "2024": 133.0,
+   "2023": 106.0,
+   "2022": 118.0,
+   "2021": 96.0,
+   "2020": 67.5,
+   "2019": 82.5,
+   "2018": 84.0,
+   "2017": 75.6,
+   "2016": 60.8
+  },
+  "AMANCIO_ORTEGA": {
+   "2026": 148.0,
+   "2025": 124.0,
+   "2020": 55.1,
+   "2019": 62.7,
+   "2018": 70.0,
+   "2017": 71.3,
+   "2016": 67.0
+  },
+  "STEVE_BALLMER": {
+   "2025": 118.0,
+   "2024": 121.0,
+   "2023": 80.7,
+   "2022": 91.4
+  },
+  "BILL_GATES": {
+   "2024": 128.0,
+   "2023": 104.0,
+   "2022": 129.0,
+   "2021": 124.0,
+   "2020": 98.0,
+   "2019": 96.5,
+   "2018": 90.0,
+   "2017": 86.0,
+   "2016": 75.0
+  },
+  "MUKESH_AMBANI": {
+   "2024": 116.0,
+   "2023": 83.4,
+   "2022": 90.7,
+   "2021": 84.5
+  },
+  "MICHAEL_BLOOMBERG": {
+   "2023": 94.5,
+   "2019": 55.5,
+   "2017": 47.5,
+   "2016": 40.0
+  },
+  "CARLOS_SLIM": {
+   "2023": 93.0,
+   "2019": 64.0,
+   "2018": 67.1,
+   "2017": 54.5,
+   "2016": 50.0
+  },
+  "JIM_WALTON": {
+   "2020": 54.6
+  },
+  "ALICE_WALTON": {
+   "2020": 54.4
+  },
+  "ROB_WALTON": {
+   "2020": 54.1
+  },
+  "CHARLES_KOCH": {
+   "2018": 60.0,
+   "2017": 48.3,
+   "2016": 39.6
+  },
+  "DAVID_KOCH": {
+   "2018": 60.0,
+   "2017": 48.3,
+   "2016": 39.6
+  }
+ },
+ "top": 10,
+ "highlight": [],
+ "hook": [
+  "Who is the richest",
+  "person in the world?"
+ ],
+ "moments": [
+  {
+   "year": 2018,
+   "kicker": "2018",
+   "lines": [
+    "Jeff Bezos passes",
+    "Bill Gates to",
+    "become No. 1"
+   ]
+  },
+  {
+   "year": 2022,
+   "kicker": "2022",
+   "lines": [
+    "Elon Musk",
+    "becomes No. 1",
+    "with $219B"
+   ]
+  },
+  {
+   "year": 2025,
+   "kicker": "2025",
+   "lines": [
+    "Bill Gates drops out",
+    "of the top 10, first",
+    "time in over 30 years"
+   ]
+  }
+ ],
+ "did_you_know": [
+  "Musk's $839B is about",
+  "7.6 times Sri Lanka's",
+  "GDP for 2026"
+ ],
+ "source": "Source: Forbes World's Billionaires lists",
+ "end_note": "each March",
+ "intro_seconds": 2.5,
+ "race_seconds": 50.7,
+ "hold_seconds": 2.5,
+ "end_seconds": 6.5,
+ "outro_seconds": 3.0,
+ "layout": {
+  "bar_scale": 0.62,
+  "callout_x1": 940,
+  "callout_y": 1150,
+  "callout_w": 380,
+  "dyk_x1": 940,
+  "dyk_y": 1120,
+  "dyk_w": 400,
+  "year_size": 140
+ }
+}
