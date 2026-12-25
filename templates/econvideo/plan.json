@@ -58,12 +58,11 @@
   },
   {
    "day": 8,
-   "topic": "World's biggest tea producers",
+   "topic": "South Asia's biggest remittance receivers",
    "group": "Sri Lanka and South Asia",
-   "data": "Check",
-   "source": "FAOSTAT",
-   "votes": 6,
-   "note": "FAOSTAT API now needs a login and OWID tea series stops in 1990; needs another official source or bulks-faostat.fao.org allowed"
+   "data": "Done",
+   "source": "World Bank",
+   "votes": 5
   },
   {
    "day": 9,
@@ -171,11 +170,12 @@
   },
   {
    "day": 22,
-   "topic": "South Asia's biggest remittance receivers",
+   "topic": "World's biggest tea producers",
    "group": "Sri Lanka and South Asia",
-   "data": "Ready",
-   "source": "World Bank",
-   "votes": 5
+   "data": "Check",
+   "source": "FAOSTAT",
+   "votes": 6,
+   "note": "FAOSTAT API now needs a login and OWID tea series stops in 1990; needs another official source or bulks-faostat.fao.org allowed"
   },
   {
    "day": 23,

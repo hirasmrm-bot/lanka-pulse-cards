@@ -46,14 +46,26 @@
    "date": "2026-12-24",
    "post_date": "2026-12-24",
    "file": "videos/day007/spec.json"
+  },
+  {
+   "day": 8,
+   "topic": "South Asia's biggest remittance receivers",
+   "date": "2026-12-25",
+   "post_date": "2026-12-25",
+   "file": "videos/day008/spec.json"
   }
  ],
- "next_day": 8,
+ "next_day": 9,
  "swaps": [
   {
    "date": "2026-12-23",
    "swap": "Day 6 (tea) and Day 8 (rupees)",
    "why": "FAO tea data could not be downloaded"
+  },
+  {
+   "date": "2026-12-25",
+   "swap": "Day 8 (tea) and Day 22 (South Asia remittances)",
+   "why": "FAO tea data still blocked (bulks-faostat.fao.org not allowed, FAOSTAT API needs login)"
   }
  ]
 }
