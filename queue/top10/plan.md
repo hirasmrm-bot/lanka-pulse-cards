@@ -3,8 +3,8 @@
 Topic order: Hiras's 1000-day list in topics-1000.txt ("நாள் 0001 ... 1000", each with EN and TA titles; 70% Sri Lanka, 30% world).
 Take the next day number after "Last day used". If a topic has no official / reliable data for a true ranking, skip it (write it under Skipped) and take the next one. Non-ranking topics (history, festivals, "Know your district", quick facts) become "10 facts about ..." with 10 points. Quiz days ("GK Quiz – Part N") become "10 questions" posts: 10 questions on the picture, answers in the first comment line of the caption ("Answers: ...").
 
-Last day used: 12
-Last post number: 011
+Last day used: 13
+Last post number: 012
 
 ## Done
 - #001 · 2026-12-14 · Day 2 · Top 10 largest districts by area (Survey Dept via DCS) · posted 8:30 PM EN + IG + Tamil
@@ -18,6 +18,7 @@ Last post number: 011
 - #009 · 2026-12-22 · Day 10 · Top 10 universities of Sri Lanka by QS Asia rank (QS World University Rankings: Asia 2027, TopUniversities.com; Webometrics page was offline) · posted 8:30 PM EN + IG + Tamil
 - #010 · 2026-12-23 · Day 11 · Railway lines of Sri Lanka, all 10 lines with routes (Wikipedia: Sri Lanka Railways, Main Line, Mihintale line; checked with Lakpura train routes guide; railway.gov.lk not reachable) · posted 8:30 PM EN + IG + Tamil
 - #011 · 2026-12-24 · Day 12 · Top 10 largest national parks by area (Department of Wildlife Conservation data via Wikipedia list, checked with WorldAtlas) · posted 8:30 PM EN + IG + Tamil
+- #012 · 2026-12-25 · Day 13 · Planets of the Solar System, 10 facts (NASA Science planet facts pages; Saturn 293 moons as of August 2026) · posted 8:30 PM EN + IG + Tamil
 
 ## Skipped
 - Day 1 · Top 10 banks by number of customers (no official customer numbers published)
