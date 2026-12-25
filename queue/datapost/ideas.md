@@ -52,7 +52,7 @@ Tags: [M] district or province map · [C] chart / ranking / comparison.
 43. [M] Average monthly household income by district ✅ 2026-12-20
 44. [M] Median household income by district (moved to plan 2026-12-20)
 45. [M] Average monthly household spending by district (moved to plan 2026-12-20)
-46. [M] Share of spending on food by district
+46. [M] Share of spending on food by district (moved to plan 2026-12-25)
 47. [C] Where a Sri Lankan family's money goes: food, housing, transport, education, health
 48. [C] Household income: 2016 vs 2019 vs 2025 (real and nominal)
 49. [C] Official poverty line over the years
@@ -210,8 +210,8 @@ Tags: [M] district or province map · [C] chart / ranking / comparison.
 193. [C] Budget deficit over 10 years
 194. [C] Interest payments vs total revenue
 195. [C] Public debt to GDP over years
-196. [C] Who Sri Lanka owes money to: lenders list
-197. [C] External debt by country (China, Japan, India, ADB, World Bank, bonds)
+196. [C] Who Sri Lanka owes money to: lenders list ✅ 2026-12-25
+197. [C] External debt by country (China, Japan, India, ADB, World Bank, bonds) ✅ 2026-12-25
 198. [C] Foreign reserves over 5 years
 199. [C] LKR vs USD over 20 years
 200. [C] LKR vs Saudi Riyal, UAE Dirham, Qatari Riyal over time
