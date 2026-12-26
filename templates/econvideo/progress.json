@@ -53,9 +53,16 @@
    "date": "2026-12-25",
    "post_date": "2026-12-25",
    "file": "videos/day008/spec.json"
+  },
+  {
+   "day": 9,
+   "topic": "Countries with the most people",
+   "date": "2026-12-26",
+   "post_date": "2026-12-26",
+   "file": "videos/day009/spec.json"
   }
  ],
- "next_day": 9,
+ "next_day": 10,
  "swaps": [
   {
    "date": "2026-12-23",
