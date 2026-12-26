@@ -17,25 +17,27 @@ Refill "Next" from ideas.md (500 titles) when it gets short. Take the first topi
 - 2026-12-23 · MAP · Who can use a computer? Computer literacy by province, Jan to Jun 2025, each district shown with its province rate (DCS Computer Literacy Statistics 2025 First Six Months, Table 2; no district table published) · posted 5 PM ✅
 - 2026-12-24 · CHART · Who buys the most Sri Lankan goods? Goods exports to main markets, Jan to Dec 2025, US$ million (EDB Export Performance 2025, confirmed by Daily FT) · posted 5 PM ✅
 - 2026-12-25 · CHART · Who does Sri Lanka owe money to? Government external debt by lender, end of September 2025, US$ million (Ministry of Finance PDMO Statistical Debt Bulletin September 2025) · posted 5 PM ✅
+- 2026-12-26 · MAP · Where do joint families live? Extended households as % of all households by district (DCS Census 2024 Final Report, Table 10.2) · posted 5 PM ✅
 
 ## Next (M = map, C = chart)
 1. C · Sri Lanka's top 10 companies on the CSE by market value (CSE)
-2. M · Average household size by district (DCS Census 2024)
-3. M · Fish production by district (Ministry of Fisheries / DCS)
-4. C · Inflation: Sri Lanka vs South Asian neighbours (IMF / national data)
-5. C · Income per person: Sri Lanka vs South Asia (IMF WEO latest)
-6. M · Women's share of foreign job departures by district (SLBFE / CBSL)
-7. M · Average monthly household spending by district (DCS HIES 2019)
-8. M · Median household income by district (DCS HIES 2019)
-9. M · Total foreign job departures by district, number of people (SLBFE / CBSL)
-10. M · Foreign job departures per 100,000 by district: 2020 vs 2025, which grew most? (SLBFE / CBSL)
-11. M · Aswesuma welfare beneficiaries by district (Welfare Benefits Board)
-12. M · Skilled workers going abroad by district (SLBFE / CBSL)
-13. C · Top 10 countries Sri Lankans go to for work (SLBFE)
-14. C · Remittances year by year since 2010 (CBSL)
-15. M · Share of household spending on food by district (DCS HIES 2019)
+2. M · Fish production by district (Ministry of Fisheries / DCS)
+3. C · Inflation: Sri Lanka vs South Asian neighbours (IMF / national data)
+4. C · Income per person: Sri Lanka vs South Asia (IMF WEO latest)
+5. M · Women's share of foreign job departures by district (SLBFE / CBSL)
+6. M · Average monthly household spending by district (DCS HIES 2019)
+7. M · Median household income by district (DCS HIES 2019)
+8. M · Total foreign job departures by district, number of people (SLBFE / CBSL)
+9. M · Foreign job departures per 100,000 by district: 2020 vs 2025, which grew most? (SLBFE / CBSL)
+10. M · Aswesuma welfare beneficiaries by district (Welfare Benefits Board)
+11. M · Skilled workers going abroad by district (SLBFE / CBSL)
+12. C · Top 10 countries Sri Lankans go to for work (SLBFE)
+13. C · Remittances year by year since 2010 (CBSL)
+14. M · Share of household spending on food by district (DCS HIES 2019)
+15. M · One-person households (people living alone) by district (DCS Census 2024, Table 10.2)
 
 ## Skipped
 - 2026-12-20 · M · GDP per person by province (CBSL): the CBSL PGDP 2024 release (22 Dec 2025) gives only provincial GDP values and shares, no per person figures; computing them would need a population figure not in the release, so not posted
 - 2026-12-24 · M · Households with own house by district (DCS Census 2024): Table 11.4 (tenure by district) is listed in the Census 2024 Final Report but its pages could not be read from this run, and the Housing Preliminary Report has no tenure table; not posted, try again later
 - 2026-12-24 · M · Labour force participation by district (DCS LFS): LFS Annual Bulletin 2025 gives LFPR only nationally (49.4%) and by gender, no district or province LFPR table
+- 2026-12-26 · M · Average household size by district (DCS Census 2024): Final Report gives average household size only nationally (3.5) and by sector (Table 10.1), no district table; dividing population by households would mix in people in institutions, so not posted
