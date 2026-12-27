@@ -57,7 +57,7 @@ Tags: [M] district or province map · [C] chart / ranking / comparison.
 48. [C] Household income: 2016 vs 2019 vs 2025 (real and nominal)
 49. [C] Official poverty line over the years
 50. [C] Poverty: urban vs rural vs estate
-51. [M] Number of poor people by district
+51. [M] Number of poor people by district (moved to plan 2026-12-27)
 52. [C] Income share of the richest 10% vs poorest 10%
 53. [C] Gini coefficient over the years
 54. [M] Aswesuma welfare beneficiaries by district (moved to plan 2026-12-23)
@@ -132,7 +132,7 @@ Tags: [M] district or province map · [C] chart / ranking / comparison.
 119. [C] LankaQR and digital payments growth
 120. [C] CDS accounts: how many Sri Lankans invest in the CSE
 121. [C] New CDS accounts per year
-122. [C] Top 10 CSE companies by market value
+122. [C] Top 10 CSE companies by market value ✅ 2026-12-27
 123. [C] CSE sectors by market value
 124. [C] ASPI year by year since 2010
 125. [C] Best and worst CSE years
