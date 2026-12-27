@@ -60,9 +60,16 @@
    "date": "2026-12-26",
    "post_date": "2026-12-26",
    "file": "videos/day009/spec.json"
+  },
+  {
+   "day": 10,
+   "topic": "South Asia's richest countries per person",
+   "date": "2026-12-27",
+   "post_date": "2026-12-27",
+   "file": "videos/day010/spec.json"
   }
  ],
- "next_day": 10,
+ "next_day": 11,
  "swaps": [
   {
    "date": "2026-12-23",
@@ -73,6 +80,23 @@
    "date": "2026-12-25",
    "swap": "Day 8 (tea) and Day 22 (South Asia remittances)",
    "why": "FAO tea data still blocked (bulks-faostat.fao.org not allowed, FAOSTAT API needs login)"
+  }
+ ],
+ "weekly": [
+  {
+   "date": "2026-12-27",
+   "en_views": {
+    "d2": 3127,
+    "d3": 244,
+    "d4": 135,
+    "d5": 245,
+    "d6": 245,
+    "d7": 228,
+    "d8": 563,
+    "d9": 238
+   },
+   "ta_views": "5 to 13 each",
+   "note": "South Asia topics with Sri Lanka highlighted do best on the English page; Tamil page gets very few views for these videos"
   }
  ]
 }
