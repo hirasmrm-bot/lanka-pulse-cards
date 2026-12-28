@@ -67,9 +67,16 @@
    "date": "2026-12-27",
    "post_date": "2026-12-27",
    "file": "videos/day010/spec.json"
+  },
+  {
+   "day": 11,
+   "topic": "Gulf and Middle East largest economies (made as Gulf economies vs Sri Lanka)",
+   "date": "2026-12-28",
+   "post_date": "2026-12-28",
+   "file": "videos/day011/spec.json"
   }
  ],
- "next_day": 11,
+ "next_day": 12,
  "swaps": [
   {
    "date": "2026-12-23",
