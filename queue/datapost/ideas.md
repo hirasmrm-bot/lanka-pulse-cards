@@ -31,11 +31,11 @@ Tags: [M] district or province map · [C] chart / ranking / comparison.
 24. [C] Remittances as a share of GDP over the years
 25. [C] Remittances vs Sri Lanka's yearly debt payments
 26. [C] Remittances in rupees vs dollars: effect of the exchange rate
-27. [M] Departures per 100,000 by province
+27. [M] Departures per 100,000 by province (moved to plan 2026-12-28)
 28. [C] Top job categories of workers going abroad
 29. [C] Workers going abroad by province: total numbers
 30. [C] Sri Lanka vs Bangladesh vs Nepal vs Pakistan vs India: remittances received
-31. [C] Remittances as % of GDP: Sri Lanka vs South Asia
+31. [C] Remittances as % of GDP: Sri Lanka vs South Asia (moved to plan 2026-12-28)
 32. [C] Record remittance months in Sri Lankan history
 33. [C] How many Sri Lankans live in each Middle East country
 34. [C] Departures by manpower level (professional, middle level, skilled, low skilled)

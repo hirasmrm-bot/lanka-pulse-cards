@@ -19,26 +19,28 @@ Refill "Next" from ideas.md (500 titles) when it gets short. Take the first topi
 - 2026-12-25 · CHART · Who does Sri Lanka owe money to? Government external debt by lender, end of September 2025, US$ million (Ministry of Finance PDMO Statistical Debt Bulletin September 2025) · posted 5 PM ✅
 - 2026-12-26 · MAP · Where do joint families live? Extended households as % of all households by district (DCS Census 2024 Final Report, Table 10.2) · posted 5 PM ✅
 - 2026-12-27 · CHART · Sri Lanka's 10 most valuable listed companies, market value at close 24 Dec 2026, Rs. billion; voting + non voting shares added for COMB and HNB (CSE trade summary via Make data store 241932, trades-latest) · posted 5 PM ✅
+- 2026-12-28 · MAP · How much does a family spend? Average monthly household expenditure by district 2019 (DCS HIES 2019 Final Results, Tables 07 and 10 agree; latest district data) · posted 5 PM ✅
 
 ## Next (M = map, C = chart)
-1. M · Fish production by district (Ministry of Fisheries / DCS)
-2. C · Inflation: Sri Lanka vs South Asian neighbours (IMF / national data)
-3. C · Income per person: Sri Lanka vs South Asia (IMF WEO latest)
-4. M · Women's share of foreign job departures by district (SLBFE / CBSL)
-5. M · Average monthly household spending by district (DCS HIES 2019)
-6. M · Median household income by district (DCS HIES 2019)
-7. M · Total foreign job departures by district, number of people (SLBFE / CBSL)
-8. M · Foreign job departures per 100,000 by district: 2020 vs 2025, which grew most? (SLBFE / CBSL)
-9. M · Aswesuma welfare beneficiaries by district (Welfare Benefits Board)
-10. M · Skilled workers going abroad by district (SLBFE / CBSL)
-11. C · Top 10 countries Sri Lankans go to for work (SLBFE)
-12. C · Remittances year by year since 2010 (CBSL)
-13. M · Share of household spending on food by district (DCS HIES 2019)
-14. M · One-person households (people living alone) by district (DCS Census 2024, Table 10.2)
-15. M · Number of poor people by district (DCS Poverty Indicators 2019)
+1. C · Inflation: Sri Lanka vs South Asian neighbours (IMF / national data)
+2. C · Income per person: Sri Lanka vs South Asia (IMF WEO latest)
+3. M · Women's share of foreign job departures by district (SLBFE / CBSL)
+4. M · Median household income by district (DCS HIES 2019)
+5. M · Total foreign job departures by district, number of people (SLBFE / CBSL)
+6. M · Foreign job departures per 100,000 by district: 2020 vs 2025, which grew most? (SLBFE / CBSL)
+7. M · Aswesuma welfare beneficiaries by district (Welfare Benefits Board)
+8. M · Skilled workers going abroad by district (SLBFE / CBSL)
+9. C · Top 10 countries Sri Lankans go to for work (SLBFE)
+10. C · Remittances year by year since 2010 (CBSL)
+11. M · Share of household spending on food by district (DCS HIES 2019)
+12. M · One-person households (people living alone) by district (DCS Census 2024, Table 10.2)
+13. M · Number of poor people by district (DCS Poverty Indicators 2019)
+14. M · Foreign job departures per 100,000 by province (SLBFE / CBSL)
+15. C · Remittances as % of GDP: Sri Lanka vs South Asia (World Bank)
 
 ## Skipped
 - 2026-12-20 · M · GDP per person by province (CBSL): the CBSL PGDP 2024 release (22 Dec 2025) gives only provincial GDP values and shares, no per person figures; computing them would need a population figure not in the release, so not posted
 - 2026-12-24 · M · Households with own house by district (DCS Census 2024): Table 11.4 (tenure by district) is listed in the Census 2024 Final Report but its pages could not be read from this run, and the Housing Preliminary Report has no tenure table; not posted, try again later
 - 2026-12-24 · M · Labour force participation by district (DCS LFS): LFS Annual Bulletin 2025 gives LFPR only nationally (49.4%) and by gender, no district or province LFPR table
 - 2026-12-26 · M · Average household size by district (DCS Census 2024): Final Report gives average household size only nationally (3.5) and by sector (Table 10.1), no district table; dividing population by households would mix in people in institutions, so not posted
+- 2026-12-28 · M · Fish production by district (Ministry of Fisheries / DCS): the Fisheries Ministry Performance Report 2025 has only national totals (marine 308,205 MT, inland 55,985 MT) and the DCS fisheries tables could not be read from this run; CBSL table 1.24 is by province only. Not posted, try again later with the Fisheries Statistics book
