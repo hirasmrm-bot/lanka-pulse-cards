@@ -37,3 +37,23 @@ Which Gulf country do you work in? Tell us in the comments 👇
 - IMF NGDPD (WEO October 2026), the same download as Day 1 (18 Dec 2026). Starts in 1981 because Kuwait has no 1980 value.
 - Checks: Sri Lanka 2024 IMF $99.6B vs CBSL US$98.98B; Saudi Arabia above $1 trillion in 2022 matches official reports. Older IMF editions show different Gulf numbers (for example Saudi Arabia 2024 $1,101B, UAE $537B) because Saudi Arabia and the UAE later revised their GDP; this video uses the latest IMF figures.
 - Sri Lanka was bigger than Oman in 1997 to 1999 and 2015 to 2021; in 2025 they were almost equal ($108.9B and $109.4B).
+
+## YouTube description
+Gulf economies vs Sri Lanka, 1981 to 2026 💰
+
+How big are the Gulf economies next to Sri Lanka? Saudi Arabia is far ahead at $1.34 trillion in 2026, then the UAE ($661 billion), Qatar ($203 billion), Kuwait ($147 billion) and Oman ($121 billion). Sri Lanka comes next at $111 billion, bigger than Bahrain ($46 billion).
+
+Qatar passed Kuwait in 2010. Sri Lanka passed Oman in 2015, but Oman moved ahead again in the 2022 crisis. Saudi Arabia passed $1 trillion in 2022.
+
+💡 Saudi Arabia's economy is about 12 times Sri Lanka's in 2026.
+
+Which Gulf country do you work in? Tell us in the comments 👇
+
+📊 Source: IMF World Economic Outlook, October 2026 (imf.org). GDP in US dollars. 2026 is an IMF projection.
+
+New economy video every day at 7 PM Sri Lanka time. Subscribe for more!
+
+#LankaXpress #SriLanka #SaudiArabia #UAE #GCC #Shorts
+
+## YouTube tags
+Gulf economies, GCC economy, Saudi Arabia economy, UAE economy, Qatar economy, Kuwait economy, Oman economy, Bahrain economy, Sri Lanka economy, Sri Lanka GDP, Sri Lanka vs Saudi Arabia, GDP comparison, GDP ranking, bar chart race, IMF data, Middle East economy, LankaXpress
