@@ -1,0 +1,19 @@
+{
+ "theme": "light",
+ "kicker": "LESSONS FROM SITE",
+ "scenes": [
+  {
+   "kind": "quote",
+   "text": "The best claim is the one you never need, because the record was clear from day one.",
+   "by": "What site taught me"
+  },
+  {
+   "kind": "point",
+   "num": "01",
+   "head": "Write it down the same day",
+   "body": "A site instruction you did not record is a variation you cannot claim."
+  }
+ ],
+ "outro_line": "for more QS and contract tips",
+ "source": ""
+}

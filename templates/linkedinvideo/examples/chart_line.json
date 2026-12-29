@@ -1,0 +1,119 @@
+{
+ "style": "line",
+ "theme": "ocean",
+ "kicker": "TOURISTS TO SRI LANKA  |  PER YEAR",
+ "title1": "India, UK and China",
+ "title2": "tourists to Sri Lanka",
+ "pill": "2010 to 2025",
+ "x": [
+  "2010",
+  "2011",
+  "2012",
+  "2013",
+  "2014",
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "series": [
+  {
+   "name": "India",
+   "color": "#F7923A",
+   "values": [
+    126882,
+    171374,
+    176340,
+    208795,
+    242734,
+    316247,
+    356729,
+    384628,
+    424887,
+    355002,
+    89357,
+    56268,
+    123004,
+    302844,
+    416974,
+    531511
+   ]
+  },
+  {
+   "name": "UK",
+   "color": "#60A5FA",
+   "values": [
+    105496,
+    106082,
+    114218,
+    137416,
+    144168,
+    161845,
+    188159,
+    201879,
+    254176,
+    198776,
+    55455,
+    16646,
+    85187,
+    130088,
+    178339,
+    212277
+   ]
+  },
+  {
+   "name": "China",
+   "color": "#F87171",
+   "values": [
+    11660,
+    18507,
+    27316,
+    54288,
+    128166,
+    214783,
+    271577,
+    268952,
+    265965,
+    167863,
+    26147,
+    2417,
+    4715,
+    68789,
+    131681,
+    132035
+   ]
+  }
+ ],
+ "fmt": {
+  "kind": "count",
+  "decimals": 0
+ },
+ "hook": [
+  "Who sends Sri Lanka",
+  "the most tourists?"
+ ],
+ "moments": [
+  {
+   "x": "2021",
+   "kicker": "2021",
+   "lines": [
+    "COVID year:",
+    "India 56,268"
+   ]
+  }
+ ],
+ "did_you_know": [
+  "India 2025: 531,511",
+  "more than double the UK"
+ ],
+ "source": "Source: SLTDA (sltda.gov.lk)",
+ "draw_seconds": 18,
+ "outro_line": "for more data stories"
+}

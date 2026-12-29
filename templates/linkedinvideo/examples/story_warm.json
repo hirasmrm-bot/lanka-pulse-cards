@@ -1,0 +1,40 @@
+{
+ "theme": "warm",
+ "kicker": "LESSONS FROM SITE",
+ "scenes": [
+  {
+   "kind": "title",
+   "kicker": "8 YEARS AS A QS",
+   "title": "Small habits that protect your claims",
+   "sub": "Simple things I still do every week"
+  },
+  {
+   "kind": "point",
+   "num": "01",
+   "head": "Write it down the same day",
+   "body": "A site instruction you did not record is a variation you cannot claim."
+  },
+  {
+   "kind": "stat",
+   "value": "28",
+   "label": "days to give notice",
+   "note": "FIDIC 1999 Sub-Clause 20.1. Miss it and the claim can be lost."
+  },
+  {
+   "kind": "list",
+   "head": "Before every payment application:",
+   "items": [
+    "Check the measured quantities",
+    "Match the approved variations",
+    "Attach the backup sheets"
+   ]
+  },
+  {
+   "kind": "quote",
+   "text": "The best claim is the one you never need, because the record was clear from day one.",
+   "by": "What site taught me"
+  }
+ ],
+ "outro_line": "for more QS and contract tips",
+ "source": ""
+}

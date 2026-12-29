@@ -1,0 +1,59 @@
+{
+ "style": "bars",
+ "theme": "steel",
+ "kicker": "TOURISTS TO SRI LANKA  |  FROM INDIA",
+ "title1": "Indian tourists",
+ "title2": "to Sri Lanka",
+ "pill": "2015 to 2025",
+ "x": [
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "series": [
+  {
+   "name": "India",
+   "values": [
+    316247,
+    356729,
+    384628,
+    424887,
+    355002,
+    89357,
+    56268,
+    123004,
+    302844,
+    416974,
+    531511
+   ]
+  }
+ ],
+ "fmt": {
+  "kind": "count",
+  "decimals": 0
+ },
+ "moments": [
+  {
+   "x": "2021",
+   "kicker": "2021",
+   "lines": [
+    "COVID year:",
+    "only 56,268"
+   ]
+  }
+ ],
+ "did_you_know": [
+  "2025: 531,511,",
+  "a new record"
+ ],
+ "source": "Source: SLTDA (sltda.gov.lk)",
+ "draw_seconds": 14
+}
