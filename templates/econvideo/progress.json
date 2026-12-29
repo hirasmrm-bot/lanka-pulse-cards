@@ -74,9 +74,16 @@
    "date": "2026-12-28",
    "post_date": "2026-12-28",
    "file": "videos/day011/spec.json"
+  },
+  {
+   "day": 12,
+   "topic": "Sri Lanka's top tourist source countries",
+   "date": "2026-12-29",
+   "post_date": "2026-12-29",
+   "file": "videos/day012/spec.json"
   }
  ],
- "next_day": 12,
+ "next_day": 13,
  "swaps": [
   {
    "date": "2026-12-23",
