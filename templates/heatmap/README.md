@@ -1,5 +1,8 @@
 # CSE heatmap posts (approved by Hiras on 23 Dec 2026)
 
+> **NEW RULE, 30 Dec 2026 (Hiras), overrides everything below about Tamil:** the Tamil page "LankaXpress தமிழ்" is CLOSED. Make ONLY the English picture and post it with ONE run of scenario 8317417: `caption` (English, no hashtags), `caption_si` (Sinhala, same full message), `caption_ta` (Tamil, same full message, then all hashtags once: #LankaXpress #SriLanka + topic tags). Make joins them English, Sinhala, Tamil. No second run, no `only_ta`, no Tamil picture. Limits: English 800, Sinhala 650, Tamil 650 characters. Full rule: project doc claude/lanka-pulse-source-rules.md, section 0, rule 0.
+
+
 Treemap of the **50 biggest CSE companies** (by market value, ordinary .N0000 shares). Box size = market value, colour = share price change (green up, red down). Ticker + % in each box. **No company logos.** 7:00 PM Sri Lanka time, English page (+ Instagram) and Tamil page (separate Tamil picture).
 
 ## Which post, which day (Sri Lanka date)

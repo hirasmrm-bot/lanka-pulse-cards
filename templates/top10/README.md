@@ -1,5 +1,8 @@
 # LankaXpress TOP 10 · General Knowledge · daily 8:30 PM Sri Lanka time
 
+> **NEW RULE, 30 Dec 2026 (Hiras), overrides everything below about Tamil:** the Tamil page "LankaXpress தமிழ்" is CLOSED. Make ONLY the English picture and post it with ONE run of scenario 8317417: `caption` (English, no hashtags), `caption_si` (Sinhala, same full message), `caption_ta` (Tamil, same full message, then all hashtags once: #LankaXpress #SriLanka + topic tags). Make joins them English, Sinhala, Tamil. No second run, no `only_ta`, no Tamil picture. Limits: English 800, Sinhala 650, Tamil 650 characters. Full rule: project doc claude/lanka-pulse-source-rules.md, section 0, rule 0.
+
+
 Approved by Hiras 12 Dec 2026. English picture + caption to English page and Instagram; Tamil picture + Tamil caption to the Tamil page.
 
 ## Picture (python3 top10.py spec.json out.jpg; see example-en.json / example-ta.json)

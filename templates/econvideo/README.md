@@ -1,5 +1,8 @@
 # LankaXpress daily economy video (bar chart race)
 
+> **NEW RULE, 30 Dec 2026 (Hiras), overrides the caption steps below:** the Tamil page is CLOSED. Hiras posts the video only on the English page. Give him ONE combined caption: English (as before, with source line, no hashtags), blank line, the same full message in simple Sri Lankan Sinhala (technical words in English), blank line, the same full message in friendly Sri Lankan Tamil, blank line, hashtags once (#LankaXpress #SriLanka + topic tags, no #LankaXpressதமிழ்). Save it in captions.md as "Facebook caption (EN + SI + TA)". YouTube title/description/tags stay English. Sunday stats: English page only.
+
+
 Approved by Hiras on 18 Dec 2026. One video a day from `plan.json` (100 topics, 50 world and 50 Sri Lanka and South Asia, in posting order).
 Claude makes the video and sends it to Hiras with an English and a Tamil caption. Hiras uploads it himself (the Make free plan posts pictures only).
 Upload time (decided 18 Dec 2026 from the page's own numbers): 7:00 PM Sri Lanka time (4:30 PM Riyadh), Facebook Reels, Instagram Reels and YouTube Shorts. Hiras can schedule the Reel in Meta Business Suite in the morning.
