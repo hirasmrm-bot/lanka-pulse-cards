@@ -81,9 +81,16 @@
    "date": "2026-12-29",
    "post_date": "2026-12-29",
    "file": "videos/day012/spec.json"
+  },
+  {
+   "day": 13,
+   "topic": "Biggest gold reserves by country",
+   "date": "2026-12-30",
+   "post_date": "2026-12-30",
+   "file": "videos/day013/spec.json"
   }
  ],
- "next_day": 13,
+ "next_day": 14,
  "swaps": [
   {
    "date": "2026-12-23",
