@@ -22,23 +22,24 @@ Refill "Next" from ideas.md (500 titles) when it gets short. Take the first topi
 - 2026-12-28 · MAP · How much does a family spend? Average monthly household expenditure by district 2019 (DCS HIES 2019 Final Results, Tables 07 and 10 agree; latest district data) · posted 5 PM ✅
 - 2026-12-29 · MAP · What does a typical family earn? Median monthly household income by district 2019 (DCS HIES 2019 Final Results; latest district data) · NOT auto-posted: Make had only 9 operations left, pictures and captions sent to Hiras to post manually
 - 2026-12-30 · MAP · Who lives alone? One-person households as % of all households by district (DCS Census 2024 Final Report, Table 10.2; 60+ figures from Table 10.10) · NOT auto-posted: Make paused (operations used up), picture and caption sent to Hiras to post manually
+- 2026-12-31 · MAP · Where do more women go abroad? Women as % of foreign job departures by district 2025 (SLBFE Annual Statistical Report 2025, district table; all 25 districts match CBSL Economic and Social Statistics) · NOT auto-posted: Make paused (operations used up until reset 1 Jan 2027), picture and caption sent to Hiras to post manually
 
 ## Next (M = map, C = chart)
 1. C · Inflation: Sri Lanka vs South Asian neighbours (IMF / national data)
 2. C · Income per person: Sri Lanka vs South Asia (IMF WEO latest)
-3. M · Women's share of foreign job departures by district (SLBFE / CBSL)
-4. M · Total foreign job departures by district, number of people (SLBFE / CBSL)
-5. M · Foreign job departures per 100,000 by district: 2020 vs 2025, which grew most? (SLBFE / CBSL)
-6. M · Aswesuma welfare beneficiaries by district (Welfare Benefits Board)
-7. M · Skilled workers going abroad by district (SLBFE / CBSL)
-8. C · Top 10 countries Sri Lankans go to for work (SLBFE)
-9. C · Remittances year by year since 2010 (CBSL)
-10. M · Share of household spending on food by district (DCS HIES 2019)
-11. M · Number of poor people by district (DCS Poverty Indicators 2019)
-12. M · Foreign job departures per 100,000 by province (SLBFE / CBSL)
-13. C · Remittances as % of GDP: Sri Lanka vs South Asia (World Bank)
-14. M · Median household income by district: 2019 vs 2025, if DCS publishes HIES 2025 district tables (HIES 2025 bulletin is out, national/sector only so far)
-15. M · Elderly people (60+) as % of population by district (DCS Census 2024)
+3. M · Total foreign job departures by district, number of people (SLBFE / CBSL)
+4. M · Foreign job departures per 100,000 by district: 2020 vs 2025, which grew most? (SLBFE / CBSL)
+5. M · Aswesuma welfare beneficiaries by district (Welfare Benefits Board)
+6. M · Skilled workers going abroad by district (SLBFE / CBSL)
+7. C · Top 10 countries Sri Lankans go to for work (SLBFE)
+8. C · Remittances year by year since 2010 (CBSL)
+9. M · Share of household spending on food by district (DCS HIES 2019)
+10. M · Number of poor people by district (DCS Poverty Indicators 2019)
+11. M · Foreign job departures per 100,000 by province (SLBFE / CBSL)
+12. C · Remittances as % of GDP: Sri Lanka vs South Asia (World Bank)
+13. M · Median household income by district: 2019 vs 2025, if DCS publishes HIES 2025 district tables (HIES 2025 bulletin is out, national/sector only so far)
+14. M · Elderly people (60+) as % of population by district (DCS Census 2024)
+15. M · Housemaid / domestic worker departures by district (SLBFE Annual Statistical Report)
 
 ## Skipped
 - 2026-12-20 · M · GDP per person by province (CBSL): the CBSL PGDP 2024 release (22 Dec 2025) gives only provincial GDP values and shares, no per person figures; computing them would need a population figure not in the release, so not posted
