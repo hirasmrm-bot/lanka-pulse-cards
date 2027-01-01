@@ -76,7 +76,7 @@ body{{width:1080px;height:1080px;background:#111214;color:#fff;font-family:Inter
 <div class="t">{html.escape(spec['asset'].upper())}</div>
 <div class="u">{html.escape(spec['unit'])}</div>
 <div class="box" style="left:46px"><div class="l">ALL-TIME HIGH</div><div class="v">{money(ath)}</div><div class="s">{nice_date(spec['ath_date'])}</div></div>
-<div class="box" style="left:552px"><div class="l">TODAY</div><div class="v">{money(today)}</div><div class="s">{spec['date']}</div></div>
+<div class="box" style="left:552px"><div class="l">TODAY</div><div class="v">{money(today)}</div><div class="s">{nice_date(spec['today_date']) if spec.get('today_date') else spec['date']}</div></div>
 <div class="big">{big}</div>
 <div class="cl">LAST 1 YEAR · DASHED LINE = ALL-TIME HIGH</div>
 <div class="ch">{''.join(svg)}</div>
