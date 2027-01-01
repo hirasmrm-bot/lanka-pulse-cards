@@ -1,0 +1,145 @@
+[
+ {
+  "key": "languages",
+  "color": "#E85A86",
+  "icon": "bubbles",
+  "tag": "NOW IN 3 LANGUAGES",
+  "en": "Sri Lanka's money news. <i>In your language.</i>",
+  "si": "ලංකාවේ මුදල් පුවත් ඔබේ භාෂාවෙන්",
+  "ta": "இலங்கையின் பண செய்திகள் உங்கள் மொழியில்",
+  "chips": [
+   "English",
+   "සිංහල",
+   "தமிழ்"
+  ],
+  "ensize": 72
+ },
+ {
+  "key": "gold",
+  "color": "#F5C518",
+  "icon": "gold",
+  "tag": "GOLD RATE DAILY",
+  "en": "Today's gold rate. <i>Every morning.</i>",
+  "si": "හැමදාම උදේ අද රන් මිල",
+  "ta": "ஒவ்வொரு காலையும் இன்றைய தங்க விலை",
+  "chips": [
+   "24K",
+   "22K",
+   "1 pawn + 1 gram"
+  ]
+ },
+ {
+  "key": "market",
+  "color": "#22C55E",
+  "icon": "candles",
+  "tag": "STOCK MARKET",
+  "en": "CSE updates. <i>Every trading day.</i>",
+  "si": "කොටස් වෙළඳපොළ තොරතුරු, හැම වෙළඳ දිනකම",
+  "ta": "பங்குச்சந்தை தகவல்கள், ஒவ்வொரு வர்த்தக நாளும்",
+  "chips": [
+   "ASPI",
+   "S&P SL20",
+   "Heatmaps",
+   "Market close"
+  ]
+ },
+ {
+  "key": "economy",
+  "color": "#38BDF8",
+  "icon": "rupee",
+  "tag": "ECONOMY NEWS",
+  "ensize": 74,
+  "en": "Fuel. Rupee. Central Bank. <i>IMF. Budget.</i>",
+  "si": "ඉන්ධන, රුපියල, මහ බැංකුව, IMF, අයවැය",
+  "ta": "எரிபொருள், ரூபாய், மத்திய வங்கி, IMF, வரவுசெலவு",
+  "chips": [
+   "News that touches your pocket"
+  ]
+ },
+ {
+  "key": "maps",
+  "color": "#A78BFA",
+  "icon": "map",
+  "tag": "DATA MAPS",
+  "en": "Sri Lanka, <i>explained in maps.</i>",
+  "si": "සිතියම්වලින් ලංකාව තේරුම් ගන්න",
+  "ta": "வரைபடங்களில் இலங்கையை புரிந்துகொள்ளுங்கள்",
+  "chips": [
+   "25 districts",
+   "Official data",
+   "Every day 5 PM"
+  ]
+ },
+ {
+  "key": "top10",
+  "color": "#FB923C",
+  "icon": "ten",
+  "tag": "TOP 10 DAILY",
+  "en": "A new TOP 10. <i>Every night.</i>",
+  "si": "හැම රාත්‍රියකම අලුත් TOP 10ක්",
+  "ta": "ஒவ்வொரு இரவும் புதிய TOP 10",
+  "chips": [
+   "8:30 PM SL time",
+   "Sri Lanka + World"
+  ]
+ },
+ {
+  "key": "videos",
+  "color": "#F43F5E",
+  "icon": "play",
+  "tag": "VIDEOS",
+  "en": "The economy <i>in 60 seconds.</i>",
+  "si": "තත්පර 60කින් ආර්ථිකය",
+  "ta": "60 விநாடிகளில் பொருளாதாரம்",
+  "chips": [
+   "Race charts",
+   "Sri Lanka stories",
+   "Money lessons"
+  ]
+ },
+ {
+  "key": "business",
+  "color": "#14B8A6",
+  "icon": "growth",
+  "tag": "BUSINESS",
+  "ensize": 76,
+  "en": "Good news from <i>Sri Lankan business.</i>",
+  "si": "ලංකාවේ ව්‍යාපාරවලින් හොඳ ආරංචි",
+  "ta": "இலங்கை வணிகங்களின் நல்ல செய்திகள்",
+  "chips": [
+   "Profits",
+   "Investments",
+   "Big projects"
+  ]
+ },
+ {
+  "key": "lessons",
+  "color": "#84CC16",
+  "icon": "bulb",
+  "tag": "MONEY LESSONS",
+  "en": "Learn money. <i>Simply.</i>",
+  "si": "මුදල් ගැන සරලව ඉගෙන ගන්න",
+  "ta": "பணத்தைப் பற்றி எளிமையாக கற்றுக்கொள்ளுங்கள்",
+  "chips": [
+   "Saving",
+   "Loans",
+   "Smart habits"
+  ]
+ },
+ {
+  "key": "follow",
+  "color": "#F5C518",
+  "icon": "phone",
+  "tag": "JOIN US",
+  "cta": "Follow, like and share",
+  "en": "Follow LankaXpress <i>everywhere.</i>",
+  "si": "LankaXpress අනුගමනය කරන්න",
+  "ta": "LankaXpress ஐ பின்தொடருங்கள்",
+  "chips": [
+   "Facebook",
+   "Instagram",
+   "X",
+   "YouTube"
+  ]
+ }
+]
