@@ -17,7 +17,7 @@ def get(url):
     raise RuntimeError(f"{url}: {last}")
 out = {"fetched_at": dt.datetime.utcnow().isoformat() + "Z", "assets": {}, "errors": ERR}
 def yahoo(sym, key, name):
-    d = json.loads(get(f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=max&interval=1d"))["chart"]["result"][0]
+    d = json.loads(get(f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=5y&interval=1d"))["chart"]["result"][0]
     q = d["indicators"]["quote"][0]; ts = d["timestamp"]
     rows = [(dt.datetime.utcfromtimestamp(t).date().isoformat(), h, c) for t, h, c in zip(ts, q["high"], q["close"]) if h and c]
     hi = max(rows, key=lambda r: r[1]); last = rows[-1]

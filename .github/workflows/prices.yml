@@ -1,7 +1,5 @@
 name: Fetch prices (How far from the top)
 on:
-  schedule:
-    - cron: "15 9 * * 5"   # every Friday 09:15 UTC = 12:15 PM Saudi
   workflow_dispatch: {}
   push:
     paths: ["data/prices/request.txt"]
