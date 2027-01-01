@@ -25,7 +25,6 @@ Last post number: 019
 - #016 · 2026-12-29 · Day 17 · Top 10 largest government hospitals by beds (Ministry of Health, State Sector Hospital Bed Data 31.12.2024; Karapitiya 2,066 checked with Sunday Times) · NOT auto posted: Make credits low (9 ops), pictures and captions sent to Hiras to post manually
 - #017 · 2026-12-30 · Day 18 · Names and nicknames of Sri Lanka, 10 names (Wikipedia: Names of Sri Lanka, checked with Ultimate Sri Lanka Guide and Swedish Nomad) · English picture only, trilingual caption (Tamil page closed) · NOT auto posted: Make paused (operations used up), picture and caption sent to Hiras to post manually
 - #018 · 2026-12-31 · Day 19 · United Nations, 10 key facts (un.org About Us; UN News 30 Dec 2026 on Catherine Pollard as caretaker Secretary-General from 1 Jan 2027) · English picture only, trilingual caption · NOT auto posted: Make paused (operations used up, resets 1 Jan 2027), picture and caption sent to Hiras to post manually
-
 - #019 · 2027-01-01 · Day 20 · Know your district: Colombo, 10 facts (Census 2024 provisional results, Extraordinary Gazette 2437/45; Colombo District Secretariat performance report 2018; Wikipedia: Colombo District, Municipal councils of Sri Lanka) · English picture only, trilingual caption · posted 8:30 PM EN + IG
 
 ## Skipped
