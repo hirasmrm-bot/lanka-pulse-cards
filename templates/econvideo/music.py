@@ -4,6 +4,8 @@ Made entirely in code, so it is our own and safe to post anywhere.
 Usage: python3 music.py IN.mp4 OUT.mp4 SEED [STYLE]
   SEED  = the day number. It picks the style (if STYLE is not given), key, tempo and pattern.
   STYLE = one of: pop, piano, cinematic, lofi, electro, marimba, guitar, ambient
+  MUSIC_LUFS (env, optional) = loudness, default -16. Use -19 for mild, soft music
+  (Hiras, 1 Jan 2027: "put a mild music"). Mild styles: piano, lofi, ambient, guitar, marimba.
 Hiras asked for clearly different music for different videos: the style rotates with the
 day number (8 styles), and key/tempo/chords also change, so no two days sound the same.
 """
@@ -300,7 +302,7 @@ def main():
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
         w.writeframes((mix * 32767).astype('<i2').tobytes())
     r = subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', inp, '-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
-                        '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-c:a', 'aac', '-b:a', '192k', '-shortest',
+                        '-af', f"loudnorm=I={os.environ.get('MUSIC_LUFS', '-16')}:TP=-1.5:LRA=11", '-c:a', 'aac', '-b:a', '192k', '-shortest',
                         '-movflags', '+faststart', outp])
     os.remove(wav)
     print('ok' if r.returncode == 0 else 'ffmpeg failed', outp, f'{dur:.1f}s', style)
