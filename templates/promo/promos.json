@@ -12,7 +12,12 @@
    "සිංහල",
    "தமிழ்"
   ],
-  "ensize": 72
+  "ensize": 72,
+  "cap_emoji": "🇱🇰",
+  "cap_en": "Sri Lanka's money news, now in English, Sinhala and Tamil.",
+  "cap_si": "ලංකාවේ මුදල් පුවත් දැන් ඔබේ භාෂාවෙන්.",
+  "cap_ta": "இலங்கையின் பண செய்திகள் இப்போது உங்கள் மொழியில்.",
+  "cap_tags": "#SriLankaEconomy #Finance"
  },
  {
   "key": "gold",
@@ -26,7 +31,12 @@
    "24K",
    "22K",
    "1 pawn + 1 gram"
-  ]
+  ],
+  "cap_emoji": "🪙",
+  "cap_en": "Check today's gold rate with us every morning.",
+  "cap_si": "හැමදාම උදේ අද රන් මිල අපෙන් දැනගන්න.",
+  "cap_ta": "ஒவ்வொரு காலையும் இன்றைய தங்க விலையை எங்களிடம் பாருங்கள்.",
+  "cap_tags": "#GoldRate #Finance"
  },
  {
   "key": "market",
@@ -41,7 +51,12 @@
    "S&P SL20",
    "Heatmaps",
    "Market close"
-  ]
+  ],
+  "cap_emoji": "📈",
+  "cap_en": "CSE market updates every trading day.",
+  "cap_si": "හැම වෙළඳ දිනකම CSE තොරතුරු.",
+  "cap_ta": "ஒவ்வொரு வர்த்தக நாளும் CSE தகவல்கள்.",
+  "cap_tags": "#CSE #StockMarket"
  },
  {
   "key": "economy",
@@ -54,7 +69,12 @@
   "ta": "எரிபொருள், ரூபாய், மத்திய வங்கி, IMF, வரவுசெலவு",
   "chips": [
    "News that touches your pocket"
-  ]
+  ],
+  "cap_emoji": "💰",
+  "cap_en": "Fuel, rupee, Central Bank, IMF and Budget news in simple words.",
+  "cap_si": "ඉන්ධන, රුපියල, මහ බැංකුව, IMF සහ අයවැය පුවත් සරලව.",
+  "cap_ta": "எரிபொருள், ரூபாய், மத்திய வங்கி, IMF, வரவுசெலவு செய்திகள் எளிய மொழியில்.",
+  "cap_tags": "#SriLankaEconomy #Finance"
  },
  {
   "key": "maps",
@@ -68,7 +88,12 @@
    "25 districts",
    "Official data",
    "Every day 5 PM"
-  ]
+  ],
+  "cap_emoji": "🗺️",
+  "cap_en": "A new Sri Lanka data map every day at 5 PM.",
+  "cap_si": "හැමදාම හවස 5ට අලුත් ශ්‍රී ලංකා දත්ත සිතියමක්.",
+  "cap_ta": "ஒவ்வொரு நாளும் மாலை 5 மணிக்கு புதிய இலங்கை தரவு வரைபடம்.",
+  "cap_tags": "#SriLankaData #Maps"
  },
  {
   "key": "top10",
@@ -81,7 +106,12 @@
   "chips": [
    "8:30 PM SL time",
    "Sri Lanka + World"
-  ]
+  ],
+  "cap_emoji": "🔟",
+  "cap_en": "TOP 10 lists every night at 8:30 PM.",
+  "cap_si": "හැම රෑම 8:30ට TOP 10 ලැයිස්තුවක්.",
+  "cap_ta": "ஒவ்வொரு இரவும் 8:30 மணிக்கு TOP 10 பட்டியல்.",
+  "cap_tags": "#Top10 #SriLankaEconomy"
  },
  {
   "key": "videos",
@@ -95,7 +125,12 @@
    "Race charts",
    "Sri Lanka stories",
    "Money lessons"
-  ]
+  ],
+  "cap_emoji": "▶️",
+  "cap_en": "The economy explained in 60 second videos.",
+  "cap_si": "තත්පර 60ක වීඩියෝවලින් ආර්ථිකය සරලව.",
+  "cap_ta": "60 வினாடி வீடியோக்களில் பொருளாதாரம் எளிதாக.",
+  "cap_tags": "#SriLankaEconomy #Videos"
  },
  {
   "key": "business",
@@ -110,7 +145,12 @@
    "Profits",
    "Investments",
    "Big projects"
-  ]
+  ],
+  "cap_emoji": "🌱",
+  "cap_en": "Good business news from Sri Lanka, not just the bad.",
+  "cap_si": "ලංකාවේ හොඳ ව්‍යාපාරික පුවත් ද අපෙන්.",
+  "cap_ta": "இலங்கையின் நல்ல வணிகச் செய்திகளும் எங்களிடம்.",
+  "cap_tags": "#SriLankaBusiness #GoodNews"
  },
  {
   "key": "lessons",
@@ -124,7 +164,12 @@
    "Saving",
    "Loans",
    "Smart habits"
-  ]
+  ],
+  "cap_emoji": "💡",
+  "cap_en": "Saving, loans and smart money habits, made simple.",
+  "cap_si": "ඉතුරුම්, ණය සහ මුදල් හසුරුවන හොඳ පුරුදු සරලව.",
+  "cap_ta": "சேமிப்பு, கடன், புத்திசாலித்தனமான பண பழக்கங்கள் எளிதாக.",
+  "cap_tags": "#MoneyTips #PersonalFinance"
  },
  {
   "key": "follow",
@@ -140,6 +185,11 @@
    "Instagram",
    "X",
    "YouTube"
-  ]
+  ],
+  "cap_emoji": "🙏",
+  "cap_en": "Like and share with your friends and family!",
+  "cap_si": "ඔබේ යාළුවන්ට සහ පවුලේ අයට Like, Share කරන්න.",
+  "cap_ta": "உங்கள் நண்பர்கள், குடும்பத்தினருடன் Like, Share செய்யுங்கள்.",
+  "cap_tags": "#SriLankaEconomy #Finance"
  }
 ]
