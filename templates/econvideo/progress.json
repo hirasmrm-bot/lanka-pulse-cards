@@ -95,9 +95,18 @@
    "date": "2026-12-31",
    "post_date": "2026-12-31",
    "file": "videos/day014/spec.json"
+  },
+  {
+   "day": 15,
+   "topic": "World's biggest oil producers",
+   "date": "2027-01-01",
+   "post_date": "2027-01-01",
+   "file": "videos/day015/spec.json",
+   "music": "electro",
+   "x_copy": "videos/2027-01-01-day015.mp4"
   }
  ],
- "next_day": 15,
+ "next_day": 16,
  "swaps": [
   {
    "date": "2026-12-23",
