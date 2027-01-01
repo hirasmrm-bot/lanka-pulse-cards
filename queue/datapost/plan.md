@@ -23,6 +23,7 @@ Refill "Next" from ideas.md (500 titles) when it gets short. Take the first topi
 - 2026-12-29 · MAP · What does a typical family earn? Median monthly household income by district 2019 (DCS HIES 2019 Final Results; latest district data) · NOT auto-posted: Make had only 9 operations left, pictures and captions sent to Hiras to post manually
 - 2026-12-30 · MAP · Who lives alone? One-person households as % of all households by district (DCS Census 2024 Final Report, Table 10.2; 60+ figures from Table 10.10) · NOT auto-posted: Make paused (operations used up), picture and caption sent to Hiras to post manually
 - 2026-12-31 · MAP · Where do more women go abroad? Women as % of foreign job departures by district 2025 (SLBFE Annual Statistical Report 2025, district table; all 25 districts match CBSL Economic and Social Statistics) · NOT auto-posted: Make paused (operations used up until reset 1 Jan 2027), picture and caption sent to Hiras to post manually
+- 2027-01-01 · MAP · Where do more older people live? People aged 65 and over as % of population by district, 2024 (DCS Census 2024 Basic Population Information report, Table 5; matches the DCS GN-level Excel extract: Kegalle 15.1% highest, Trincomalee 7.4% lowest) · NOT auto-posted: Make paused (operations reset 6:46 PM SL 1 Jan 2027), picture and caption sent to Hiras to post manually
 
 ## Next (M = map, C = chart)
 1. C · Inflation: Sri Lanka vs South Asian neighbours (IMF / national data)
@@ -38,8 +39,9 @@ Refill "Next" from ideas.md (500 titles) when it gets short. Take the first topi
 11. M · Foreign job departures per 100,000 by province (SLBFE / CBSL)
 12. C · Remittances as % of GDP: Sri Lanka vs South Asia (World Bank)
 13. M · Median household income by district: 2019 vs 2025, if DCS publishes HIES 2025 district tables (HIES 2025 bulletin is out, national/sector only so far)
-14. M · Elderly people (60+) as % of population by district (DCS Census 2024)
-15. M · Housemaid / domestic worker departures by district (SLBFE Annual Statistical Report)
+14. M · Housemaid / domestic worker departures by district (SLBFE Annual Statistical Report)
+15. M · Dependency ratio by district, children + 65+ per 100 working age (DCS Census 2024, Table 5)
+16. M · Children under 15 as % of population by district (DCS Census 2024, Table 5)
 
 ## Skipped
 - 2026-12-20 · M · GDP per person by province (CBSL): the CBSL PGDP 2024 release (22 Dec 2025) gives only provincial GDP values and shares, no per person figures; computing them would need a population figure not in the release, so not posted
