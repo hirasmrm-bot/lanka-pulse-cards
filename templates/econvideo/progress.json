@@ -104,9 +104,18 @@
    "file": "videos/day015/spec.json",
    "music": "electro",
    "x_copy": "videos/2027-01-01-day015.mp4"
+  },
+  {
+   "day": 16,
+   "topic": "South Asia's foreign currency reserves (1990 to 2025)",
+   "date": "2027-01-02",
+   "post_date": "2027-01-02",
+   "file": "videos/day016/spec.json",
+   "music": "piano",
+   "x_copy": "videos/2027-01-02-day016.mp4"
   }
  ],
- "next_day": 16,
+ "next_day": 17,
  "swaps": [
   {
    "date": "2026-12-23",
